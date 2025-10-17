@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <title>About Us - Peniel Petroserve Limited</title>
+    <link rel="shortcut icon" href="assets/images/logo.png" type="image/x-icon" />
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+
+    <!-- AOS Animation -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              'sans': ['Space Grotesk', 'system-ui', 'sans-serif'],
+              'display': ['Outfit', 'sans-serif'],
+            },
+            colors: {
+              primary: {
+                50: '#fff7ed',
+                400: '#fb923c',
+                500: '#f97316',
+                600: '#ea580c',
+                700: '#c2410c',
+              },
+              accent: {
+                500: '#06b6d4',
+                600: '#0891b2',
+                700: '#0e7490',
+              },
+              dark: {
+                800: '#1e293b',
+                900: '#0f172a',
+                950: '#020617',
+              }
+            }
+          }
+        }
+      }
+    </script>
+
+    <style>
+      body {
+        font-family: 'Space Grotesk', sans-serif;
+      }
+      .font-display {
+        font-family: 'Outfit', sans-serif;
+      }
+      .glass {
+        background: rgba(255, 255, 255, 0.05);
+        backdrop-filter: blur(10px);
+        border: 1px solid rgba(255, 255, 255, 0.1);
+      }
+      .glass-dark {
+        background: rgba(15, 23, 42, 0.7);
+        backdrop-filter: blur(20px);
+        border: 1px solid rgba(255, 255, 255, 0.1);
+      }
+      .gradient-text {
+        background: linear-gradient(135deg, #f97316 0%, #ea580c 50%, #06b6d4 100%);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+      }
+      .card-hover {
+        transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+      }
+      .card-hover:hover {
+        transform: translateY(-12px) scale(1.02);
+      }
+      ::-webkit-scrollbar {
+        width: 10px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #0f172a;
+      }
+      ::-webkit-scrollbar-thumb {
+        background: linear-gradient(180deg, #f97316, #ea580c);
+        border-radius: 5px;
+      }
+    </style>
+  </head>
+
+  <body class="bg-dark-950 text-white antialiased overflow-x-hidden">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full top-0 z-50 transition-all duration-300" id="navbar">
+      <div class="glass-dark">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="flex justify-between items-center h-20">
+            <div class="flex-shrink-0 z-10">
+              <a href="index.html" class="flex items-center space-x-3">
+                <img src="assets/images/logo.png" alt="Logo" class="h-12 w-auto" />
+              </a>
+            </div>
+
+            <div class="hidden lg:flex items-center space-x-1">
+              <a href="index.html" class="px-4 py-2 text-white hover:text-primary-400 font-medium transition-colors duration-200">Home</a>
+              <a href="about.html" class="relative px-4 py-2 text-primary-400 font-semibold group">
+                About
+                <span class="absolute bottom-0 left-0 w-full h-0.5 bg-gradient-to-r from-primary-500 to-accent-500"></span>
+              </a>
+              <a href="services.html" class="px-4 py-2 text-white hover:text-primary-400 font-medium transition-colors duration-200">Services</a>
+              <a href="equipments.html" class="px-4 py-2 text-white hover:text-primary-400 font-medium transition-colors duration-200">Equipment</a>
+              <a href="contact.html" class="ml-4 relative px-8 py-3 bg-gradient-to-r from-primary-600 to-primary-700 text-white font-bold rounded-full overflow-hidden group">
+                <span class="relative z-10">Contact Us</span>
+                <div class="absolute inset-0 bg-gradient-to-r from-primary-700 to-primary-800 transform scale-x-0 group-hover:scale-x-100 transition-transform origin-left duration-300"></div>
+              </a>
+            </div>
+
+            <button class="lg:hidden text-white focus:outline-none z-10" id="mobile-menu-btn">
+              <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path id="menu-icon" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                <path id="close-icon" class="hidden" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="hidden lg:hidden glass-dark border-t border-white/10" id="mobile-menu">
+        <div class="px-4 py-6 space-y-3 max-w-7xl mx-auto">
+          <a href="index.html" class="block text-white hover:text-primary-400 py-3 px-4 rounded-lg hover:bg-white/5 transition-all">Home</a>
+          <a href="about.html" class="block text-primary-400 font-bold py-3 px-4 rounded-lg bg-white/5">About</a>
+          <a href="services.html" class="block text-white hover:text-primary-400 py-3 px-4 rounded-lg hover:bg-white/5 transition-all">Services</a>
+          <a href="equipments.html" class="block text-white hover:text-primary-400 py-3 px-4 rounded-lg hover:bg-white/5 transition-all">Equipment</a>
+          <a href="contact.html" class="block bg-gradient-to-r from-primary-600 to-primary-700 text-white text-center px-6 py-4 rounded-full font-bold mt-4">Contact Us</a>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="relative h-[60vh] flex items-center justify-center overflow-hidden pt-20">
+      <img src="assets/images/equipments/102.jpeg" alt="About" class="absolute inset-0 w-full h-full object-cover" />
+      <div class="absolute inset-0 bg-gradient-to-br from-dark-950/95 via-dark-950/85 to-dark-950/70"></div>
+
+      <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <div data-aos="fade-up" data-aos-duration="1000">
+          <div class="inline-block mb-4">
+            <span class="px-4 py-2 bg-primary-600/20 border border-primary-500/50 rounded-full text-primary-400 text-sm font-bold">
+              ABOUT US
+            </span>
+          </div>
+          <h1 class="font-display text-5xl md:text-7xl font-black text-white mb-4">
+            Who We Are
+          </h1>
+          <div class="flex items-center justify-center gap-2 text-gray-400">
+            <a href="index.html" class="hover:text-primary-400 transition-colors">Home</a>
+            <i class="fas fa-chevron-right text-sm"></i>
+            <span class="text-primary-400">About</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Content -->
+    <section class="relative py-20 md:py-32">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-4xl mx-auto mb-16" data-aos="fade-up" data-aos-duration="1000">
+          <h2 class="font-display text-3xl lg:text-5xl font-black text-white mb-6">
+            About <span class="gradient-text">Peniel Petroserve Limited</span>
+          </h2>
+          <p class="text-lg text-gray-300 leading-relaxed">
+            At Peniel Petroserve Limited, we specialize in providing a wide range of services including equipment rental, procurement, corrosion control, and supply of welding consumables. Our services are designed to meet the needs of construction companies, industrial facilities, and oil and gas companies. With a focus on quality and timely delivery, we ensure that our clients receive the best possible solutions for their projects.
+          </p>
+        </div>
+
+        <!-- Mission & Vision -->
+        <div class="grid lg:grid-cols-2 gap-16 mb-20">
+          <!-- Mission -->
+          <div class="grid lg:grid-cols-1 gap-12 items-center" data-aos="fade-right" data-aos-duration="1000">
+            <div class="relative">
+              <div class="absolute -inset-4 bg-gradient-to-r from-primary-600/20 to-accent-600/20 rounded-3xl blur-2xl"></div>
+              <img src="assets/images/equipments/5.jpeg" alt="Mission" class="relative rounded-3xl shadow-2xl w-full" />
+            </div>
+            <div>
+              <div class="inline-block mb-4">
+                <span class="px-4 py-2 bg-primary-600/20 border border-primary-500/50 rounded-full text-primary-400 text-sm font-bold">
+                  OUR MISSION
+                </span>
+              </div>
+              <h3 class="font-display text-3xl font-bold text-white mb-4">Transforming The Industry</h3>
+              <p class="text-gray-300 leading-relaxed">
+                At Peniel Petroserve Limited, we are deeply committed to transforming the landscape of the oil and gas industry through the delivery of innovative and sustainable engineering solutions. Our mission extends beyond the mere provision of services; we aim to revolutionize operational efficiency, champion environmental stewardship, and catalyze economic growth for our clients and the broader community.
+              </p>
+            </div>
+          </div>
+
+          <!-- Vision -->
+          <div class="grid lg:grid-cols-1 gap-12 items-center" data-aos="fade-left" data-aos-duration="1000">
+            <div>
+              <div class="inline-block mb-4">
+                <span class="px-4 py-2 bg-accent-600/20 border border-accent-500/50 rounded-full text-accent-400 text-sm font-bold">
+                  OUR VISION
+                </span>
+              </div>
+              <h3 class="font-display text-3xl font-bold text-white mb-4">Global Leadership</h3>
+              <p class="text-gray-300 leading-relaxed">
+                Our vision at Peniel Petroserve Limited is to ascend as the undisputed global leader in providing unparalleled engineering services to the oil and gas industry. We envision ourselves at the forefront of the industry, renowned for our relentless pursuit of innovation, our steadfast commitment to sustainability, and our unwavering standards of excellence.
+              </p>
+            </div>
+            <div class="relative">
+              <div class="absolute -inset-4 bg-gradient-to-r from-accent-600/20 to-primary-600/20 rounded-3xl blur-2xl"></div>
+              <img src="assets/images/equipments/7.jpeg" alt="Vision" class="relative rounded-3xl shadow-2xl w-full" />
+            </div>
+          </div>
+        </div>
+
+        <!-- Values -->
+        <div class="grid lg:grid-cols-2 gap-16 items-center mb-20">
+          <div class="relative" data-aos="fade-right" data-aos-duration="1000">
+            <div class="absolute -inset-4 bg-gradient-to-r from-primary-600/20 to-accent-600/20 rounded-3xl blur-2xl"></div>
+            <img src="assets/images/equipments/31.jpeg" alt="Values" class="relative rounded-3xl shadow-2xl w-full" />
+          </div>
+
+          <div data-aos="fade-left" data-aos-duration="1000">
+            <div class="inline-block mb-6">
+              <span class="px-4 py-2 bg-primary-600/20 border border-primary-500/50 rounded-full text-primary-400 text-sm font-bold">
+                WHY CHOOSE US
+              </span>
+            </div>
+            <h2 class="font-display text-3xl lg:text-5xl font-black text-white mb-6">
+              Modern Oil & Gas <span class="gradient-text">Service Provider</span>
+            </h2>
+            <p class="text-gray-300 mb-8 leading-relaxed">
+              At Peniel Petroserve Limited, our primary purpose is to provide top-notch services and solutions that meet the unique needs of our clients. We strive to exceed expectations and establish long-lasting relationships based on trust and reliability.
+            </p>
+
+            <div class="space-y-6">
+              <div class="glass-dark p-6 rounded-2xl border border-white/10">
+                <div class="flex items-start gap-4">
+                  <div class="w-12 h-12 bg-gradient-to-br from-primary-600 to-primary-700 rounded-xl flex items-center justify-center flex-shrink-0">
+                    <i class="fas fa-award text-white text-xl"></i>
+                  </div>
+                  <div>
+                    <h4 class="font-bold text-white text-lg mb-2">Excellence in Oil and Gas Solutions</h4>
+                    <p class="text-gray-400">We are dedicated to revolutionizing the oil and gas industry with cutting-edge engineering services.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="glass-dark p-6 rounded-2xl border border-white/10">
+                <div class="flex items-start gap-4">
+                  <div class="w-12 h-12 bg-gradient-to-br from-accent-600 to-accent-700 rounded-xl flex items-center justify-center flex-shrink-0">
+                    <i class="fas fa-lightbulb text-white text-xl"></i>
+                  </div>
+                  <div>
+                    <h4 class="font-bold text-white text-lg mb-2">Modern Technology & Expert Engineering</h4>
+                    <p class="text-gray-400">Our expertise is your gain, as we navigate the complexities of energy extraction with precision and innovation.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="py-20 bg-gradient-to-br from-primary-600 to-primary-800">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid md:grid-cols-4 gap-8">
+          <div class="text-center" data-aos="fade-up" data-aos-delay="100">
+            <div class="font-display text-5xl md:text-6xl font-bold text-white mb-2">
+              <span class="counter" data-target="100">0</span>+
+            </div>
+            <p class="text-primary-100 text-lg font-medium">Projects Complete</p>
+          </div>
+          <div class="text-center" data-aos="fade-up" data-aos-delay="200">
+            <div class="font-display text-5xl md:text-6xl font-bold text-white mb-2">
+              <span class="counter" data-target="300">0</span>+
+            </div>
+            <p class="text-primary-100 text-lg font-medium">Quality Team Members</p>
+          </div>
+          <div class="text-center" data-aos="fade-up" data-aos-delay="300">
+            <div class="font-display text-5xl md:text-6xl font-bold text-white mb-2">
+              <span class="counter" data-target="5">0</span>+
+            </div>
+            <p class="text-primary-100 text-lg font-medium">Awards Winning</p>
+          </div>
+          <div class="text-center" data-aos="fade-up" data-aos-delay="400">
+            <div class="font-display text-5xl md:text-6xl font-bold text-white mb-2">
+              <span class="counter" data-target="10">0</span>+
+            </div>
+            <p class="text-primary-100 text-lg font-medium">Years Experience</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="relative py-32">
+      <img src="assets/images/equipments/65.jpeg" alt="Background" class="absolute inset-0 w-full h-full object-cover" />
+      <div class="absolute inset-0 bg-gradient-to-r from-dark-950 via-dark-950/95 to-dark-950/80"></div>
+
+      <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <div data-aos="fade-up" data-aos-duration="1000">
+          <h2 class="font-display text-4xl lg:text-6xl font-black text-white mb-6">
+            Ready to Start <span class="gradient-text">Your Project?</span>
+          </h2>
+          <p class="text-xl text-gray-300 mb-10 max-w-2xl mx-auto">
+            Let's discuss how our engineering expertise can bring your vision to life.
+          </p>
+          <a href="contact.html" class="inline-flex items-center gap-2 px-8 py-4 bg-gradient-to-r from-primary-600 to-primary-700 text-white font-bold rounded-full shadow-2xl hover:scale-105 transition-all">
+            Get Consultation
+            <i class="fas fa-arrow-right"></i>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="relative pt-20 pb-10 border-t border-white/10">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid md:grid-cols-12 gap-12 mb-16">
+          <div class="md:col-span-5">
+            <img src="assets/images/logo.png" alt="Logo" class="h-12 mb-6" />
+            <p class="text-gray-400 leading-relaxed mb-6">
+              Leading provider of advanced engineering solutions for the oil and gas industry. Excellence, innovation, and sustainability in every project.
+            </p>
+            <div class="flex gap-3">
+              <a href="#" class="w-12 h-12 rounded-full glass border border-white/10 flex items-center justify-center hover:bg-primary-600 transition-all">
+                <i class="fab fa-facebook-f text-white"></i>
+              </a>
+              <a href="#" class="w-12 h-12 rounded-full glass border border-white/10 flex items-center justify-center hover:bg-primary-600 transition-all">
+                <i class="fab fa-twitter text-white"></i>
+              </a>
+              <a href="#" class="w-12 h-12 rounded-full glass border border-white/10 flex items-center justify-center hover:bg-primary-600 transition-all">
+                <i class="fab fa-instagram text-white"></i>
+              </a>
+              <a href="#" class="w-12 h-12 rounded-full glass border border-white/10 flex items-center justify-center hover:bg-primary-600 transition-all">
+                <i class="fab fa-linkedin-in text-white"></i>
+              </a>
+            </div>
+          </div>
+
+          <div class="md:col-span-2">
+            <h3 class="font-display text-white text-lg font-bold mb-6">Quick Links</h3>
+            <ul class="space-y-3">
+              <li><a href="index.html" class="text-gray-400 hover:text-primary-400 transition-colors">Home</a></li>
+              <li><a href="about.html" class="text-gray-400 hover:text-primary-400 transition-colors">About Us</a></li>
+              <li><a href="services.html" class="text-gray-400 hover:text-primary-400 transition-colors">Services</a></li>
+              <li><a href="equipments.html" class="text-gray-400 hover:text-primary-400 transition-colors">Equipment</a></li>
+              <li><a href="contact.html" class="text-gray-400 hover:text-primary-400 transition-colors">Contact</a></li>
+            </ul>
+          </div>
+
+          <div class="md:col-span-2">
+            <h3 class="font-display text-white text-lg font-bold mb-6">Services</h3>
+            <ul class="space-y-3">
+              <li><a href="services.html" class="text-gray-400 hover:text-primary-400 transition-colors">Fabrication</a></li>
+              <li><a href="services.html" class="text-gray-400 hover:text-primary-400 transition-colors">Corrosion Control</a></li>
+              <li><a href="services.html" class="text-gray-400 hover:text-primary-400 transition-colors">Material Supply</a></li>
+              <li><a href="services.html" class="text-gray-400 hover:text-primary-400 transition-colors">Equipment Lease</a></li>
+            </ul>
+          </div>
+
+          <div class="md:col-span-3">
+            <h3 class="font-display text-white text-lg font-bold mb-6">Contact Info</h3>
+            <div class="space-y-3 text-sm">
+              <p class="flex items-center gap-2 text-gray-400">
+                <i class="fas fa-envelope text-primary-400"></i>
+                info@penielpetroserve.com
+              </p>
+              <p class="flex items-center gap-2 text-gray-400">
+                <i class="fas fa-phone text-primary-400"></i>
+                +234 817 2750 582
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="pt-8 border-t border-white/10 text-center">
+          <p class="text-gray-400 text-sm">
+            &copy; 2024 <a href="index.html" class="text-primary-400 hover:text-primary-300">Peniel Petroserve Limited</a>. All rights reserved.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Scroll to Top -->
+    <button id="scrollTop" class="fixed bottom-8 right-8 w-14 h-14 bg-gradient-to-r from-primary-600 to-primary-700 text-white rounded-full shadow-2xl hover:scale-110 transition-all opacity-0 invisible z-50">
+      <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- AOS Animation Script -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <script>
+      AOS.init({
+        duration: 1000,
+        once: true,
+        offset: 100
+      });
+
+      // Mobile Menu
+      const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+      const mobileMenu = document.getElementById('mobile-menu');
+      const menuIcon = document.getElementById('menu-icon');
+      const closeIcon = document.getElementById('close-icon');
+
+      mobileMenuBtn.addEventListener('click', () => {
+        mobileMenu.classList.toggle('hidden');
+        menuIcon.classList.toggle('hidden');
+        closeIcon.classList.toggle('hidden');
+      });
+
+      // Counter Animation
+      const counters = document.querySelectorAll('.counter');
+      const animateCounter = (counter) => {
+        const target = parseInt(counter.getAttribute('data-target'));
+        const duration = 2000;
+        const increment = target / (duration / 16);
+        let current = 0;
+
+        const updateCounter = () => {
+          current += increment;
+          if (current < target) {
+            counter.textContent = Math.ceil(current);
+            requestAnimationFrame(updateCounter);
+          } else {
+            counter.textContent = target;
+          }
+        };
+
+        updateCounter();
+      };
+
+      const counterObserver = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            animateCounter(entry.target);
+            counterObserver.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.5 });
+
+      counters.forEach(counter => counterObserver.observe(counter));
+
+      // Scroll to Top
+      const scrollTopBtn = document.getElementById('scrollTop');
+
+      window.addEventListener('scroll', () => {
+        if (window.pageYOffset > 300) {
+          scrollTopBtn.classList.remove('opacity-0', 'invisible');
+        } else {
+          scrollTopBtn.classList.add('opacity-0', 'invisible');
+        }
+      });
+
+      scrollTopBtn.addEventListener('click', () => {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      });
+    </script>
+  </body>
+</html>

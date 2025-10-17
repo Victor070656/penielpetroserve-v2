@@ -1,0 +1,913 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Equipment - Peniel Petroserve Limited</title>
+  <link rel="shortcut icon" href="assets/images/logo.png" type="image/x-icon" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { 'sans': ['Space Grotesk', 'sans-serif'], 'display': ['Outfit', 'sans-serif'] },
+          colors: {
+            primary: { 400: '#fb923c', 500: '#f97316', 600: '#ea580c', 700: '#c2410c' },
+            accent: { 500: '#06b6d4', 600: '#0891b2' },
+            dark: { 800: '#1e293b', 900: '#0f172a', 950: '#020617' }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body { font-family: 'Space Grotesk', sans-serif; }
+    .font-display { font-family: 'Outfit', sans-serif; }
+    .glass-dark { background: rgba(15, 23, 42, 0.7); backdrop-filter: blur(20px); border: 1px solid rgba(255, 255, 255, 0.1); }
+    .gradient-text { background: linear-gradient(135deg, #f97316 0%, #ea580c 50%, #06b6d4 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+  </style>
+</head>
+<body class="bg-dark-950 text-white antialiased overflow-x-hidden">
+  <!-- Navigation -->
+  <nav class="fixed w-full top-0 z-50" id="navbar">
+    <div class="glass-dark">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex justify-between items-center h-20">
+          <a href="index.html"><img src="assets/images/logo.png" alt="Logo" class="h-12" /></a>
+          <div class="hidden lg:flex items-center space-x-1">
+            <a href="index.html" class="px-4 py-2 text-white hover:text-primary-400 font-medium transition-colors">Home</a>
+            <a href="about.html" class="px-4 py-2 text-white hover:text-primary-400 font-medium transition-colors">About</a>
+            <a href="services.html" class="px-4 py-2 text-white hover:text-primary-400 font-medium transition-colors">Services</a>
+            <a href="equipments.html" class="relative px-4 py-2 text-primary-400 font-semibold">Equipment<span class="absolute bottom-0 left-0 w-full h-0.5 bg-gradient-to-r from-primary-500 to-accent-500"></span></a>
+            <a href="contact.html" class="ml-4 px-8 py-3 bg-gradient-to-r from-primary-600 to-primary-700 text-white font-bold rounded-full">Contact Us</a>
+          </div>
+          <button class="lg:hidden text-white" id="mobile-menu-btn">
+            <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path id="menu-icon" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+              <path id="close-icon" class="hidden" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+    <div class="hidden glass-dark border-t border-white/10" id="mobile-menu">
+      <div class="px-4 py-6 space-y-3">
+        <a href="index.html" class="block text-white py-3 px-4 rounded-lg hover:bg-white/5">Home</a>
+        <a href="about.html" class="block text-white py-3 px-4 rounded-lg hover:bg-white/5">About</a>
+        <a href="services.html" class="block text-white py-3 px-4 rounded-lg hover:bg-white/5">Services</a>
+        <a href="equipments.html" class="block text-primary-400 font-bold py-3 px-4 rounded-lg bg-white/5">Equipment</a>
+        <a href="contact.html" class="block bg-gradient-to-r from-primary-600 to-primary-700 text-white text-center px-6 py-4 rounded-full font-bold">Contact Us</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Page Header -->
+  <section class="relative h-[60vh] flex items-center justify-center pt-20">
+    <img src="assets/images/equipments/102.jpeg" alt="Equipment" class="absolute inset-0 w-full h-full object-cover" />
+    <div class="absolute inset-0 bg-gradient-to-br from-dark-950/95 via-dark-950/85 to-dark-950/70"></div>
+    <div class="relative z-10 text-center" data-aos="fade-up">
+      <span class="px-4 py-2 bg-primary-600/20 border border-primary-500/50 rounded-full text-primary-400 text-sm font-bold">EQUIPMENT</span>
+      <h1 class="font-display text-5xl md:text-7xl font-black text-white mt-4 mb-4">Our Equipment</h1>
+      <div class="flex items-center justify-center gap-2 text-gray-400">
+        <a href="index.html" class="hover:text-primary-400">Home</a>
+        <i class="fas fa-chevron-right text-sm"></i>
+        <span class="text-primary-400">Equipment</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Equipment Gallery -->
+  <section class="py-20 md:py-32">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-16" data-aos="fade-up">
+        <h2 class="font-display text-4xl lg:text-6xl font-black text-white mb-6">Premium Equipment <span class="gradient-text">For Lease</span></h2>
+        <p class="text-xl text-gray-400 max-w-3xl mx-auto">Peniel Petroserve Limited has become the partner of choice in the area of equipment leasing. We represent Ace Winches and Emce Winches as a partner offering direct supply from the OEM and also provide specialized equipment rental solutions for the oil and gas industry.</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <!-- Equipment Items -->
+        <div class="group relative overflow-hidden rounded-2xl" data-aos="fade-up" data-aos-delay="50">
+          <div class="aspect-[4/3]">
+            <img src="assets/images/equipments/67.jpeg" alt="15Ton CAT Forklift" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
+          </div>
+          <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-dark-950/40 to-transparent flex items-end p-6">
+            <p class="text-white font-bold text-lg">15Ton CAT Forklift</p>
+          </div>
+        </div>
+
+        <div class="group relative overflow-hidden rounded-2xl" data-aos="fade-up" data-aos-delay="100">
+          <div class="aspect-[4/3]">
+            <img src="assets/images/equipments/15.jpeg" alt="900CFM Diesel Engine Atlascopco Air-compressor" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
+          </div>
+          <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-dark-950/40 to-transparent flex items-end p-6">
+            <p class="text-white font-bold text-sm">900CFM Diesel Engine Atlascopco Air-compressor</p>
+          </div>
+        </div>
+
+        <div class="group relative overflow-hidden rounded-2xl" data-aos="fade-up" data-aos-delay="150">
+          <div class="aspect-[4/3]">
+            <img src="assets/images/equipments/112.jpg" alt="5Ton Telescopic Forklift" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
+          </div>
+          <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-dark-950/40 to-transparent flex items-end p-6">
+            <p class="text-white font-bold text-lg">5Ton Telescopic Forklift</p>
+          </div>
+        </div>
+
+        <div class="group relative overflow-hidden rounded-2xl" data-aos="fade-up" data-aos-delay="50">
+          <div class="aspect-[4/3]">
+            <img src="assets/images/equipments/4.jpeg" alt="400cfm Air compressor" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
+          </div>
+          <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-dark-950/40 to-transparent flex items-end p-6">
+            <p class="text-white font-bold text-lg">400cfm Air compressor</p>
+          </div>
+        </div>
+
+        <div class="group relative overflow-hidden rounded-2xl" data-aos="fade-up" data-aos-delay="100">
+          <div class="aspect-[4/3]">
+            <img src="assets/images/equipments/33.jpeg" alt="Spooling Winch" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
+          </div>
+          <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-dark-950/40 to-transparent flex items-end p-6">
+            <p class="text-white font-bold text-lg">Spooling Winch</p>
+          </div>
+        </div>
+
+        <div class="group relative overflow-hidden rounded-2xl" data-aos="fade-up" data-aos-delay="150">
+          <div class="aspect-[4/3]">
+            <img src="assets/images/equipments/24.jpeg" alt="Sound-proof Generator" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
+          </div>
+          <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-dark-950/40 to-transparent flex items-end p-6">
+            <p class="text-white font-bold text-lg">Sound-proof Generator</p>
+          </div>
+        </div>
+
+        <div class="group relative overflow-hidden rounded-2xl" data-aos="fade-up" data-aos-delay="50">
+          <div class="aspect-[4/3]">
+            <img src="assets/images/equipments/49.jpeg" alt="55Ton Cranes" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
+          </div>
+          <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-dark-950/40 to-transparent flex items-end p-6">
+            <p class="text-white font-bold text-lg">55Ton Cranes</p>
+          </div>
+        </div>
+
+        <div class="group relative overflow-hidden rounded-2xl" data-aos="fade-up" data-aos-delay="100">
+          <div class="aspect-[4/3]">
+            <img src="assets/images/equipments/80.jpeg" alt="5ton Ingersollrand Airwinch" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
+          </div>
+          <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-dark-950/40 to-transparent flex items-end p-6">
+            <p class="text-white font-bold text-lg">5ton Ingersollrand Airwinch</p>
+          </div>
+        </div>
+
+        <div class="group relative overflow-hidden rounded-2xl" data-aos="fade-up" data-aos-delay="150">
+          <div class="aspect-[4/3]">
+            <img src="assets/images/equipments/8.jpeg" alt="6inches Centrifugal Pump" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
+          </div>
+          <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-dark-950/40 to-transparent flex items-end p-6">
+            <p class="text-white font-bold text-lg">6inches Centrifugal Pump</p>
+          </div>
+        </div>
+
+        <div class="group relative overflow-hidden rounded-2xl" data-aos="fade-up" data-aos-delay="50">
+          <div class="aspect-[4/3]">
+            <img src="assets/images/equipments/2.jpeg" alt="110KVA Diesel Generator" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
+          </div>
+          <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-dark-950/40 to-transparent flex items-end p-6">
+            <p class="text-white font-bold text-lg">110KVA Diesel Generator</p>
+          </div>
+        </div>
+
+        <div class="group relative overflow-hidden rounded-2xl" data-aos="fade-up" data-aos-delay="100">
+          <div class="aspect-[4/3]">
+            <img src="assets/images/equipments/3.jpeg" alt="3Ton Forklift" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
+          </div>
+          <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-dark-950/40 to-transparent flex items-end p-6">
+            <p class="text-white font-bold text-lg">3Ton Forklift</p>
+          </div>
+        </div>
+
+        <div class="group relative overflow-hidden rounded-2xl" data-aos="fade-up" data-aos-delay="150">
+          <div class="aspect-[4/3]">
+            <img src="assets/images/equipments/5.jpeg" alt="250KVA Diesel Generator" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
+          </div>
+          <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-dark-950/40 to-transparent flex items-end p-6">
+            <p class="text-white font-bold text-lg">250KVA Diesel Generator</p>
+          </div>
+        </div>
+
+        <div class="group relative overflow-hidden rounded-2xl" data-aos="fade-up" data-aos-delay="50">
+          <div class="aspect-[4/3]">
+            <img src="assets/images/equipments/6.jpeg" alt="750cfm Air Compressor" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
+          </div>
+          <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-dark-950/40 to-transparent flex items-end p-6">
+            <p class="text-white font-bold text-lg">750cfm Air Compressor</p>
+          </div>
+        </div>
+
+        <div class="group relative overflow-hidden rounded-2xl" data-aos="fade-up" data-aos-delay="100">
+          <div class="aspect-[4/3]">
+            <img src="assets/images/equipments/7.jpeg" alt="Air Compressor" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
+          </div>
+          <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-dark-950/40 to-transparent flex items-end p-6">
+            <p class="text-white font-bold text-lg">Air Compressor</p>
+          </div>
+        </div>
+
+        <div class="group relative overflow-hidden rounded-2xl" data-aos="fade-up" data-aos-delay="150">
+          <div class="aspect-[4/3]">
+            <img src="assets/images/equipments/9.jpeg" alt="Toyota 5Ton Forklift" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
+          </div>
+          <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-dark-950/40 to-transparent flex items-end p-6">
+            <p class="text-white font-bold text-lg">Toyota 5Ton Forklift</p>
+          </div>
+        </div>
+
+        <div class="group relative overflow-hidden rounded-2xl" data-aos="fade-up" data-aos-delay="50">
+          <div class="aspect-[4/3]">
+            <img src="assets/images/equipments/10.jpeg" alt="7.5ton Forklift" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
+          </div>
+          <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-dark-950/40 to-transparent flex items-end p-6">
+            <p class="text-white font-bold text-lg">7.5ton Forklift</p>
+          </div>
+        </div>
+
+        <div class="group relative overflow-hidden rounded-2xl" data-aos="fade-up" data-aos-delay="100">
+          <div class="aspect-[4/3]">
+            <img src="assets/images/equipments/11.jpeg" alt="Lowbed Truck" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
+          </div>
+          <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-dark-950/40 to-transparent flex items-end p-6">
+            <p class="text-white font-bold text-lg">Lowbed Truck</p>
+          </div>
+        </div>
+
+        <div class="group relative overflow-hidden rounded-2xl" data-aos="fade-up" data-aos-delay="150">
+          <div class="aspect-[4/3]">
+            <img src="assets/images/equipments/12.jpeg" alt="900cfm Air Compressor" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
+          </div>
+          <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-dark-950/40 to-transparent flex items-end p-6">
+            <p class="text-white font-bold text-lg">900cfm Air Compressor</p>
+          </div>
+        </div>
+
+        <div class="group relative overflow-hidden rounded-2xl" data-aos="fade-up" data-aos-delay="50">
+          <div class="aspect-[4/3]">
+            <img src="assets/images/equipments/13.jpeg" alt="7.5Ton Forklift" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
+          </div>
+          <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-dark-950/40 to-transparent flex items-end p-6">
+            <p class="text-white font-bold text-lg">7.5Ton Forklift</p>
+          </div>
+        </div>
+
+        <div class="group relative overflow-hidden rounded-2xl" data-aos="fade-up" data-aos-delay="100">
+          <div class="aspect-[4/3]">
+            <img src="assets/images/equipments/14.jpeg" alt="130KVA Perkins Diesel Generator" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
+          </div>
+          <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-dark-950/40 to-transparent flex items-end p-6">
+            <p class="text-white font-bold text-sm">130KVA Perkins Diesel Generator</p>
+          </div>
+        </div>
+
+        <div class="group relative overflow-hidden rounded-2xl" data-aos="fade-up" data-aos-delay="150">
+          <div class="aspect-[4/3]">
+            <img src="assets/images/equipments/16.jpeg" alt="750cfm Air Compressor" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
+          </div>
+          <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-dark-950/40 to-transparent flex items-end p-6">
+            <p class="text-white font-bold text-lg">750cfm Air Compressor</p>
+          </div>
+        </div>
+
+        <div class="group relative overflow-hidden rounded-2xl" data-aos="fade-up" data-aos-delay="50">
+          <div class="aspect-[4/3]">
+            <img src="assets/images/equipments/17.jpeg" alt="85ton Hydraulic Winch" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
+          </div>
+          <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-dark-950/40 to-transparent flex items-end p-6">
+            <p class="text-white font-bold text-lg">85ton Hydraulic Winch</p>
+          </div>
+        </div>
+
+        <div class="group relative overflow-hidden rounded-2xl" data-aos="fade-up" data-aos-delay="100">
+          <div class="aspect-[4/3]">
+            <img src="assets/images/equipments/18.jpeg" alt="900cfm Air Compressor" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
+          </div>
+          <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-dark-950/40 to-transparent flex items-end p-6">
+            <p class="text-white font-bold text-lg">900cfm Air Compressor</p>
+          </div>
+        </div>
+
+        <div class="group relative overflow-hidden rounded-2xl" data-aos="fade-up" data-aos-delay="150">
+          <div class="aspect-[4/3]">
+            <img src="assets/images/equipments/19.jpeg" alt="900cfm Air Compressor" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
+          </div>
+          <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-dark-950/40 to-transparent flex items-end p-6">
+            <p class="text-white font-bold text-lg">900cfm Air Compressor</p>
+          </div>
+        </div>
+
+        <div class="group relative overflow-hidden rounded-2xl" data-aos="fade-up" data-aos-delay="50">
+          <div class="aspect-[4/3]">
+            <img src="assets/images/equipments/20.jpeg" alt="10Ton Forklift" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
+          </div>
+          <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-dark-950/40 to-transparent flex items-end p-6">
+            <p class="text-white font-bold text-lg">10Ton Forklift</p>
+          </div>
+        </div>
+
+        <div class="group relative overflow-hidden rounded-2xl" data-aos="fade-up" data-aos-delay="100">
+          <div class="aspect-[4/3]">
+            <img src="assets/images/equipments/21.jpeg" alt="550cfm Air Compressor" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
+          </div>
+          <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-dark-950/40 to-transparent flex items-end p-6">
+            <p class="text-white font-bold text-lg">550cfm Air Compressor</p>
+          </div>
+        </div>
+
+        <div class="group relative overflow-hidden rounded-2xl" data-aos="fade-up" data-aos-delay="150">
+          <div class="aspect-[4/3]">
+            <img src="assets/images/equipments/22.jpeg" alt="3Ton Forklift" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
+          </div>
+          <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-dark-950/40 to-transparent flex items-end p-6">
+            <p class="text-white font-bold text-lg">3Ton Forklift</p>
+          </div>
+        </div>
+
+        <div class="group relative overflow-hidden rounded-2xl" data-aos="fade-up" data-aos-delay="50">
+          <div class="aspect-[4/3]">
+            <img src="assets/images/equipments/23.jpeg" alt="Diesel Generator" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
+          </div>
+          <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-dark-950/40 to-transparent flex items-end p-6">
+            <p class="text-white font-bold text-lg">Diesel Generator</p>
+          </div>
+        </div>
+
+        <div class="group relative overflow-hidden rounded-2xl" data-aos="fade-up" data-aos-delay="100">
+          <div class="aspect-[4/3]">
+            <img src="assets/images/equipments/25.jpeg" alt="7.5Ton Forklift" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
+          </div>
+          <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-dark-950/40 to-transparent flex items-end p-6">
+            <p class="text-white font-bold text-lg">7.5Ton Forklift</p>
+          </div>
+        </div>
+
+        <div class="group relative overflow-hidden rounded-2xl" data-aos="fade-up" data-aos-delay="150">
+          <div class="aspect-[4/3]">
+            <img src="assets/images/equipments/26.jpeg" alt="130KVA Diesel Generator" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
+          </div>
+          <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-dark-950/40 to-transparent flex items-end p-6">
+            <p class="text-white font-bold text-lg">130KVA Diesel Generator</p>
+          </div>
+        </div>
+
+        <div class="group relative overflow-hidden rounded-2xl" data-aos="fade-up" data-aos-delay="50">
+          <div class="aspect-[4/3]">
+            <img src="assets/images/equipments/27.jpeg" alt="550cfm Air Compressor" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
+          </div>
+          <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-dark-950/40 to-transparent flex items-end p-6">
+            <p class="text-white font-bold text-lg">550cfm Air Compressor</p>
+          </div>
+        </div>
+
+        <div class="group relative overflow-hidden rounded-2xl" data-aos="fade-up" data-aos-delay="100">
+          <div class="aspect-[4/3]">
+            <img src="assets/images/equipments/28.jpeg" alt="3Ton Forklift" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
+          </div>
+          <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-dark-950/40 to-transparent flex items-end p-6">
+            <p class="text-white font-bold text-lg">3Ton Forklift</p>
+          </div>
+        </div>
+
+        <div class="group relative overflow-hidden rounded-2xl" data-aos="fade-up" data-aos-delay="150">
+          <div class="aspect-[4/3]">
+            <img src="assets/images/equipments/29.jpeg" alt="6inch Centrifugal Pump" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
+          </div>
+          <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-dark-950/40 to-transparent flex items-end p-6">
+            <p class="text-white font-bold text-lg">6inch Centrifugal Pump</p>
+          </div>
+        </div>
+
+        <div class="group relative overflow-hidden rounded-2xl" data-aos="fade-up" data-aos-delay="50">
+          <div class="aspect-[4/3]">
+            <img src="assets/images/equipments/30.jpeg" alt="7.5Ton Forklift" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
+          </div>
+          <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-dark-950/40 to-transparent flex items-end p-6">
+            <p class="text-white font-bold text-lg">7.5Ton Forklift</p>
+          </div>
+        </div>
+
+        <div class="group relative overflow-hidden rounded-2xl" data-aos="fade-up" data-aos-delay="100">
+          <div class="aspect-[4/3]">
+            <img src="assets/images/equipments/31.jpeg" alt="Forklift" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
+          </div>
+          <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-dark-950/40 to-transparent flex items-end p-6">
+            <p class="text-white font-bold text-lg">Forklift</p>
+          </div>
+        </div>
+
+        <div class="group relative overflow-hidden rounded-2xl" data-aos="fade-up" data-aos-delay="150">
+          <div class="aspect-[4/3]">
+            <img src="assets/images/equipments/32.jpeg" alt="55Ton Crane" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
+          </div>
+          <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-dark-950/40 to-transparent flex items-end p-6">
+            <p class="text-white font-bold text-lg">55Ton Crane</p>
+          </div>
+        </div>
+
+        <div class="group relative overflow-hidden rounded-2xl" data-aos="fade-up" data-aos-delay="50">
+          <div class="aspect-[4/3]">
+            <img src="assets/images/equipments/34.jpeg" alt="5Ton Telescopic Forklift" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
+          </div>
+          <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-dark-950/40 to-transparent flex items-end p-6">
+            <p class="text-white font-bold text-lg">5Ton Telescopic Forklift</p>
+          </div>
+        </div>
+
+        <div class="group relative overflow-hidden rounded-2xl" data-aos="fade-up" data-aos-delay="100">
+          <div class="aspect-[4/3]">
+            <img src="assets/images/equipments/35.jpeg" alt="130KVA Diesel Generator" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
+          </div>
+          <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-dark-950/40 to-transparent flex items-end p-6">
+            <p class="text-white font-bold text-lg">130KVA Diesel Generator</p>
+          </div>
+        </div>
+
+        <div class="group relative overflow-hidden rounded-2xl" data-aos="fade-up" data-aos-delay="150">
+          <div class="aspect-[4/3]">
+            <img src="assets/images/equipments/36.jpeg" alt="900cfm Air Compressor" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
+          </div>
+          <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-dark-950/40 to-transparent flex items-end p-6">
+            <p class="text-white font-bold text-lg">900cfm Air Compressor</p>
+          </div>
+        </div>
+
+        <div class="group relative overflow-hidden rounded-2xl" data-aos="fade-up" data-aos-delay="50">
+          <div class="aspect-[4/3]">
+            <img src="assets/images/equipments/37.jpeg" alt="2.5Ton Forklift" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
+          </div>
+          <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-dark-950/40 to-transparent flex items-end p-6">
+            <p class="text-white font-bold text-lg">2.5Ton Forklift</p>
+          </div>
+        </div>
+
+        <div class="group relative overflow-hidden rounded-2xl" data-aos="fade-up" data-aos-delay="100">
+          <div class="aspect-[4/3]">
+            <img src="assets/images/equipments/38.jpeg" alt="55Ton Crane" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
+          </div>
+          <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-dark-950/40 to-transparent flex items-end p-6">
+            <p class="text-white font-bold text-lg">55Ton Crane</p>
+          </div>
+        </div>
+
+        <div class="group relative overflow-hidden rounded-2xl" data-aos="fade-up" data-aos-delay="150">
+          <div class="aspect-[4/3]">
+            <img src="assets/images/equipments/39.jpeg" alt="5Ton Telescopic Forklift" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
+          </div>
+          <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-dark-950/40 to-transparent flex items-end p-6">
+            <p class="text-white font-bold text-lg">5Ton Telescopic Forklift</p>
+          </div>
+        </div>
+
+        <div class="group relative overflow-hidden rounded-2xl" data-aos="fade-up" data-aos-delay="50">
+          <div class="aspect-[4/3]">
+            <img src="assets/images/equipments/40.jpeg" alt="130KVA Diesel Generator" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
+          </div>
+          <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-dark-950/40 to-transparent flex items-end p-6">
+            <p class="text-white font-bold text-lg">130KVA Diesel Generator</p>
+          </div>
+        </div>
+
+        <div class="group relative overflow-hidden rounded-2xl" data-aos="fade-up" data-aos-delay="100">
+          <div class="aspect-[4/3]">
+            <img src="assets/images/equipments/41.jpeg" alt="5Ton Telescopic Forklift" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
+          </div>
+          <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-dark-950/40 to-transparent flex items-end p-6">
+            <p class="text-white font-bold text-lg">5Ton Telescopic Forklift</p>
+          </div>
+        </div>
+
+        <div class="group relative overflow-hidden rounded-2xl" data-aos="fade-up" data-aos-delay="150">
+          <div class="aspect-[4/3]">
+            <img src="assets/images/equipments/42.jpeg" alt="6inches Water Pump" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
+          </div>
+          <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-dark-950/40 to-transparent flex items-end p-6">
+            <p class="text-white font-bold text-lg">6inches Water Pump</p>
+          </div>
+        </div>
+
+        <div class="group relative overflow-hidden rounded-2xl" data-aos="fade-up" data-aos-delay="50">
+          <div class="aspect-[4/3]">
+            <img src="assets/images/equipments/43.jpeg" alt="5ton Ingersollrand Airwinch" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
+          </div>
+          <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-dark-950/40 to-transparent flex items-end p-6">
+            <p class="text-white font-bold text-lg">5ton Ingersollrand Airwinch</p>
+          </div>
+        </div>
+
+        <div class="group relative overflow-hidden rounded-2xl" data-aos="fade-up" data-aos-delay="100">
+          <div class="aspect-[4/3]">
+            <img src="assets/images/equipments/44.jpeg" alt="900cfm Air Compressor" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
+          </div>
+          <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-dark-950/40 to-transparent flex items-end p-6">
+            <p class="text-white font-bold text-lg">900cfm Air Compressor</p>
+          </div>
+        </div>
+
+        <div class="group relative overflow-hidden rounded-2xl" data-aos="fade-up" data-aos-delay="150">
+          <div class="aspect-[4/3]">
+            <img src="assets/images/equipments/45.jpeg" alt="5ton Airwinch" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
+          </div>
+          <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-dark-950/40 to-transparent flex items-end p-6">
+            <p class="text-white font-bold text-lg">5ton Airwinch</p>
+          </div>
+        </div>
+
+        <div class="group relative overflow-hidden rounded-2xl" data-aos="fade-up" data-aos-delay="50">
+          <div class="aspect-[4/3]">
+            <img src="assets/images/equipments/46.jpeg" alt="7.5Ton Forklift" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
+          </div>
+          <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-dark-950/40 to-transparent flex items-end p-6">
+            <p class="text-white font-bold text-lg">7.5Ton Forklift</p>
+          </div>
+        </div>
+
+        <div class="group relative overflow-hidden rounded-2xl" data-aos="fade-up" data-aos-delay="100">
+          <div class="aspect-[4/3]">
+            <img src="assets/images/equipments/47.jpeg" alt="Welding Machine" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
+          </div>
+          <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-dark-950/40 to-transparent flex items-end p-6">
+            <p class="text-white font-bold text-lg">Welding Machine</p>
+          </div>
+        </div>
+
+        <div class="group relative overflow-hidden rounded-2xl" data-aos="fade-up" data-aos-delay="150">
+          <div class="aspect-[4/3]">
+            <img src="assets/images/equipments/48.jpeg" alt="Welding Machine" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
+          </div>
+          <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-dark-950/40 to-transparent flex items-end p-6">
+            <p class="text-white font-bold text-lg">Welding Machine</p>
+          </div>
+        </div>
+
+        <div class="group relative overflow-hidden rounded-2xl" data-aos="fade-up" data-aos-delay="50">
+          <div class="aspect-[4/3]">
+            <img src="assets/images/equipments/50.jpeg" alt="100Ton Crane" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
+          </div>
+          <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-dark-950/40 to-transparent flex items-end p-6">
+            <p class="text-white font-bold text-lg">100Ton Crane</p>
+          </div>
+        </div>
+
+        <div class="group relative overflow-hidden rounded-2xl" data-aos="fade-up" data-aos-delay="100">
+          <div class="aspect-[4/3]">
+            <img src="assets/images/equipments/51.jpeg" alt="900cfm Air Compressor" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
+          </div>
+          <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-dark-950/40 to-transparent flex items-end p-6">
+            <p class="text-white font-bold text-lg">900cfm Air Compressor</p>
+          </div>
+        </div>
+
+        <div class="group relative overflow-hidden rounded-2xl" data-aos="fade-up" data-aos-delay="150">
+          <div class="aspect-[4/3]">
+            <img src="assets/images/equipments/52.jpeg" alt="Spooling Winch" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
+          </div>
+          <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-dark-950/40 to-transparent flex items-end p-6">
+            <p class="text-white font-bold text-lg">Spooling Winch</p>
+          </div>
+        </div>
+
+        <div class="group relative overflow-hidden rounded-2xl" data-aos="fade-up" data-aos-delay="50">
+          <div class="aspect-[4/3]">
+            <img src="assets/images/equipments/53.jpeg" alt="Forklift" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
+          </div>
+          <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-dark-950/40 to-transparent flex items-end p-6">
+            <p class="text-white font-bold text-lg">Forklift</p>
+          </div>
+        </div>
+
+        <div class="group relative overflow-hidden rounded-2xl" data-aos="fade-up" data-aos-delay="100">
+          <div class="aspect-[4/3]">
+            <img src="assets/images/equipments/54.jpeg" alt="Forklift" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
+          </div>
+          <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-dark-950/40 to-transparent flex items-end p-6">
+            <p class="text-white font-bold text-lg">Forklift</p>
+          </div>
+        </div>
+
+        <div class="group relative overflow-hidden rounded-2xl" data-aos="fade-up" data-aos-delay="150">
+          <div class="aspect-[4/3]">
+            <img src="assets/images/equipments/55.jpeg" alt="6Ton Telescopic Forklift" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
+          </div>
+          <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-dark-950/40 to-transparent flex items-end p-6">
+            <p class="text-white font-bold text-lg">6Ton Telescopic Forklift</p>
+          </div>
+        </div>
+
+        <div class="group relative overflow-hidden rounded-2xl" data-aos="fade-up" data-aos-delay="50">
+          <div class="aspect-[4/3]">
+            <img src="assets/images/equipments/56.jpeg" alt="60KVA Diesel Generator" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
+          </div>
+          <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-dark-950/40 to-transparent flex items-end p-6">
+            <p class="text-white font-bold text-lg">60KVA Diesel Generator</p>
+          </div>
+        </div>
+
+        <div class="group relative overflow-hidden rounded-2xl" data-aos="fade-up" data-aos-delay="100">
+          <div class="aspect-[4/3]">
+            <img src="assets/images/equipments/corr.jpeg" alt="Corrosion Control Equipment" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
+          </div>
+          <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-dark-950/40 to-transparent flex items-end p-6">
+            <p class="text-white font-bold text-lg">Corrosion Control Equipment</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Equipment Available for Leasing -->
+  <section class="py-20 md:py-32 bg-gradient-to-b from-dark-950 to-dark-900">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-16" data-aos="fade-up">
+        <h2 class="font-display text-4xl lg:text-6xl font-black text-white mb-6">Equipment Available <span class="gradient-text">For Leasing</span></h2>
+        <p class="text-xl text-gray-400 max-w-3xl mx-auto">Complete list of our premium equipment ready for your project needs</p>
+      </div>
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <!-- Forklifts -->
+        <div class="glass-dark rounded-2xl p-8" data-aos="fade-up" data-aos-delay="50">
+          <div class="flex items-center gap-3 mb-6">
+            <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-primary-600 to-primary-700 flex items-center justify-center">
+              <i class="fas fa-forklift text-white text-xl"></i>
+            </div>
+            <h3 class="font-display text-2xl font-bold text-white">Forklifts</h3>
+          </div>
+          <ul class="space-y-3 text-gray-300">
+            <li class="flex items-start gap-2">
+              <i class="fas fa-check text-primary-400 mt-1"></i>
+              <span>15Ton CAT Forklift</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <i class="fas fa-check text-primary-400 mt-1"></i>
+              <span>10Ton Forklift</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <i class="fas fa-check text-primary-400 mt-1"></i>
+              <span>7.5Ton Forklift (Multiple Units)</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <i class="fas fa-check text-primary-400 mt-1"></i>
+              <span>6Ton Telescopic Forklift</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <i class="fas fa-check text-primary-400 mt-1"></i>
+              <span>Toyota 5Ton Forklift</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <i class="fas fa-check text-primary-400 mt-1"></i>
+              <span>5Ton Telescopic Forklift (Multiple Units)</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <i class="fas fa-check text-primary-400 mt-1"></i>
+              <span>3Ton Forklift (Multiple Units)</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <i class="fas fa-check text-primary-400 mt-1"></i>
+              <span>2.5Ton Forklift</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Air Compressors -->
+        <div class="glass-dark rounded-2xl p-8" data-aos="fade-up" data-aos-delay="100">
+          <div class="flex items-center gap-3 mb-6">
+            <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-primary-600 to-primary-700 flex items-center justify-center">
+              <i class="fas fa-wind text-white text-xl"></i>
+            </div>
+            <h3 class="font-display text-2xl font-bold text-white">Air Compressors</h3>
+          </div>
+          <ul class="space-y-3 text-gray-300">
+            <li class="flex items-start gap-2">
+              <i class="fas fa-check text-primary-400 mt-1"></i>
+              <span>900CFM Diesel Engine Atlascopco Air-compressor</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <i class="fas fa-check text-primary-400 mt-1"></i>
+              <span>900cfm Air Compressor (Multiple Units)</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <i class="fas fa-check text-primary-400 mt-1"></i>
+              <span>750cfm Air Compressor (Multiple Units)</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <i class="fas fa-check text-primary-400 mt-1"></i>
+              <span>550cfm Air Compressor (Multiple Units)</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <i class="fas fa-check text-primary-400 mt-1"></i>
+              <span>400cfm Air Compressor</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Generators -->
+        <div class="glass-dark rounded-2xl p-8" data-aos="fade-up" data-aos-delay="150">
+          <div class="flex items-center gap-3 mb-6">
+            <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-primary-600 to-primary-700 flex items-center justify-center">
+              <i class="fas fa-charging-station text-white text-xl"></i>
+            </div>
+            <h3 class="font-display text-2xl font-bold text-white">Generators</h3>
+          </div>
+          <ul class="space-y-3 text-gray-300">
+            <li class="flex items-start gap-2">
+              <i class="fas fa-check text-primary-400 mt-1"></i>
+              <span>250KVA Diesel Generator</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <i class="fas fa-check text-primary-400 mt-1"></i>
+              <span>130KVA Perkins Diesel Generator</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <i class="fas fa-check text-primary-400 mt-1"></i>
+              <span>130KVA Diesel Generator (Multiple Units)</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <i class="fas fa-check text-primary-400 mt-1"></i>
+              <span>110KVA Diesel Generator</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <i class="fas fa-check text-primary-400 mt-1"></i>
+              <span>60KVA Diesel Generator</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <i class="fas fa-check text-primary-400 mt-1"></i>
+              <span>Sound-proof Generator</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Cranes -->
+        <div class="glass-dark rounded-2xl p-8" data-aos="fade-up" data-aos-delay="50">
+          <div class="flex items-center gap-3 mb-6">
+            <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-primary-600 to-primary-700 flex items-center justify-center">
+              <i class="fas fa-truck-loading text-white text-xl"></i>
+            </div>
+            <h3 class="font-display text-2xl font-bold text-white">Cranes</h3>
+          </div>
+          <ul class="space-y-3 text-gray-300">
+            <li class="flex items-start gap-2">
+              <i class="fas fa-check text-primary-400 mt-1"></i>
+              <span>100Ton Crane</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <i class="fas fa-check text-primary-400 mt-1"></i>
+              <span>55Ton Crane (Multiple Units)</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Winches -->
+        <div class="glass-dark rounded-2xl p-8" data-aos="fade-up" data-aos-delay="100">
+          <div class="flex items-center gap-3 mb-6">
+            <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-primary-600 to-primary-700 flex items-center justify-center">
+              <i class="fas fa-cog text-white text-xl"></i>
+            </div>
+            <h3 class="font-display text-2xl font-bold text-white">Winches</h3>
+          </div>
+          <ul class="space-y-3 text-gray-300">
+            <li class="flex items-start gap-2">
+              <i class="fas fa-check text-primary-400 mt-1"></i>
+              <span>85ton Hydraulic Winch</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <i class="fas fa-check text-primary-400 mt-1"></i>
+              <span>Spooling Winch (Multiple Units)</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <i class="fas fa-check text-primary-400 mt-1"></i>
+              <span>5ton Ingersollrand Airwinch (Multiple Units)</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <i class="fas fa-check text-primary-400 mt-1"></i>
+              <span>5ton Airwinch</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Other Equipment -->
+        <div class="glass-dark rounded-2xl p-8" data-aos="fade-up" data-aos-delay="150">
+          <div class="flex items-center gap-3 mb-6">
+            <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-primary-600 to-primary-700 flex items-center justify-center">
+              <i class="fas fa-tools text-white text-xl"></i>
+            </div>
+            <h3 class="font-display text-2xl font-bold text-white">Other Equipment</h3>
+          </div>
+          <ul class="space-y-3 text-gray-300">
+            <li class="flex items-start gap-2">
+              <i class="fas fa-check text-primary-400 mt-1"></i>
+              <span>6inches Centrifugal Pump</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <i class="fas fa-check text-primary-400 mt-1"></i>
+              <span>6inches Water Pump</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <i class="fas fa-check text-primary-400 mt-1"></i>
+              <span>Welding Machine (Multiple Units)</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <i class="fas fa-check text-primary-400 mt-1"></i>
+              <span>Lowbed Truck</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <i class="fas fa-check text-primary-400 mt-1"></i>
+              <span>Corrosion Control Equipment</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="relative py-32">
+    <img src="assets/images/equipments/63.jpeg" alt="CTA" class="absolute inset-0 w-full h-full object-cover" />
+    <div class="absolute inset-0 bg-gradient-to-r from-dark-950 via-dark-950/95 to-dark-950/80"></div>
+    <div class="relative max-w-7xl mx-auto px-4 text-center" data-aos="fade-up">
+      <h2 class="font-display text-4xl lg:text-6xl font-black text-white mb-6">Need Equipment <span class="gradient-text">Rental?</span></h2>
+      <p class="text-xl text-gray-300 mb-10 max-w-2xl mx-auto">Contact us for flexible rental options tailored to your project needs.</p>
+      <a href="contact.html" class="inline-flex items-center gap-2 px-8 py-4 bg-gradient-to-r from-primary-600 to-primary-700 text-white font-bold rounded-full shadow-2xl hover:scale-105 transition-all">
+        Contact Us <i class="fas fa-arrow-right"></i>
+      </a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="pt-20 pb-10 border-t border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid md:grid-cols-12 gap-12 mb-16">
+        <div class="md:col-span-5">
+          <img src="assets/images/logo.png" alt="Logo" class="h-12 mb-6" />
+          <p class="text-gray-400 mb-6">Leading provider of advanced engineering solutions for the oil and gas industry.</p>
+          <div class="flex gap-3">
+            <a href="#" class="w-12 h-12 rounded-full glass-dark border border-white/10 flex items-center justify-center hover:bg-primary-600 transition-all"><i class="fab fa-facebook-f text-white"></i></a>
+            <a href="#" class="w-12 h-12 rounded-full glass-dark border border-white/10 flex items-center justify-center hover:bg-primary-600 transition-all"><i class="fab fa-twitter text-white"></i></a>
+            <a href="#" class="w-12 h-12 rounded-full glass-dark border border-white/10 flex items-center justify-center hover:bg-primary-600 transition-all"><i class="fab fa-instagram text-white"></i></a>
+            <a href="#" class="w-12 h-12 rounded-full glass-dark border border-white/10 flex items-center justify-center hover:bg-primary-600 transition-all"><i class="fab fa-linkedin-in text-white"></i></a>
+          </div>
+        </div>
+        <div class="md:col-span-2">
+          <h3 class="font-display text-white text-lg font-bold mb-6">Quick Links</h3>
+          <ul class="space-y-3">
+            <li><a href="index.html" class="text-gray-400 hover:text-primary-400 transition-colors">Home</a></li>
+            <li><a href="about.html" class="text-gray-400 hover:text-primary-400 transition-colors">About Us</a></li>
+            <li><a href="services.html" class="text-gray-400 hover:text-primary-400 transition-colors">Services</a></li>
+            <li><a href="equipments.html" class="text-gray-400 hover:text-primary-400 transition-colors">Equipment</a></li>
+            <li><a href="contact.html" class="text-gray-400 hover:text-primary-400 transition-colors">Contact</a></li>
+          </ul>
+        </div>
+        <div class="md:col-span-2">
+          <h3 class="font-display text-white text-lg font-bold mb-6">Services</h3>
+          <ul class="space-y-3">
+            <li><a href="services.html" class="text-gray-400 hover:text-primary-400 transition-colors">Fabrication</a></li>
+            <li><a href="services.html" class="text-gray-400 hover:text-primary-400 transition-colors">Corrosion Control</a></li>
+            <li><a href="services.html" class="text-gray-400 hover:text-primary-400 transition-colors">Material Supply</a></li>
+          </ul>
+        </div>
+        <div class="md:col-span-3">
+          <h3 class="font-display text-white text-lg font-bold mb-6">Contact</h3>
+          <div class="space-y-3 text-sm">
+            <p class="flex items-center gap-2 text-gray-400"><i class="fas fa-envelope text-primary-400"></i>info@penielpetroserve.com</p>
+            <p class="flex items-center gap-2 text-gray-400"><i class="fas fa-phone text-primary-400"></i>+234 817 2750 582</p>
+          </div>
+        </div>
+      </div>
+      <div class="pt-8 border-t border-white/10 text-center">
+        <p class="text-gray-400 text-sm">&copy; 2024 <a href="index.html" class="text-primary-400">Peniel Petroserve Limited</a>. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <button id="scrollTop" class="fixed bottom-8 right-8 w-14 h-14 bg-gradient-to-r from-primary-600 to-primary-700 text-white rounded-full shadow-2xl hover:scale-110 transition-all opacity-0 invisible z-50">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    AOS.init({ duration: 1000, once: true, offset: 100 });
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    const menuIcon = document.getElementById('menu-icon');
+    const closeIcon = document.getElementById('close-icon');
+    mobileMenuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+      menuIcon.classList.toggle('hidden');
+      closeIcon.classList.toggle('hidden');
+    });
+    const scrollTopBtn = document.getElementById('scrollTop');
+    window.addEventListener('scroll', () => {
+      scrollTopBtn.classList.toggle('opacity-0', window.pageYOffset <= 300);
+      scrollTopBtn.classList.toggle('invisible', window.pageYOffset <= 300);
+    });
+    scrollTopBtn.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+  </script>
+</body>
+</html>

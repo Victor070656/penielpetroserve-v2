@@ -1,0 +1,1143 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <title>Peniel Petroserve Limited - Advanced Oil & Gas Solutions</title>
+    <link rel="shortcut icon" href="assets/images/logo.png" type="image/x-icon" />
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+
+    <!-- AOS Animation -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              'sans': ['Space Grotesk', 'system-ui', 'sans-serif'],
+              'display': ['Outfit', 'sans-serif'],
+            },
+            colors: {
+              primary: {
+                50: '#fff7ed',
+                100: '#ffedd5',
+                200: '#fed7aa',
+                300: '#fdba74',
+                400: '#fb923c',
+                500: '#f97316',
+                600: '#ea580c',
+                700: '#c2410c',
+                800: '#9a3412',
+                900: '#7c2d12',
+              },
+              accent: {
+                500: '#06b6d4',
+                600: '#0891b2',
+                700: '#0e7490',
+              },
+              dark: {
+                50: '#f8fafc',
+                100: '#f1f5f9',
+                800: '#1e293b',
+                900: '#0f172a',
+                950: '#020617',
+              }
+            },
+            backgroundImage: {
+              'gradient-radial': 'radial-gradient(var(--tw-gradient-stops))',
+              'gradient-conic': 'conic-gradient(from 180deg at 50% 50%, var(--tw-gradient-stops))',
+            }
+          }
+        }
+      }
+    </script>
+
+    <style>
+      body {
+        font-family: 'Space Grotesk', sans-serif;
+      }
+      .font-display {
+        font-family: 'Outfit', sans-serif;
+      }
+
+      /* Hero Gradient Animation */
+      @keyframes gradient {
+        0% { background-position: 0% 50%; }
+        50% { background-position: 100% 50%; }
+        100% { background-position: 0% 50%; }
+      }
+
+      .animated-gradient {
+        background: linear-gradient(-45deg, #f97316, #ea580c, #c2410c, #06b6d4);
+        background-size: 400% 400%;
+        animation: gradient 15s ease infinite;
+      }
+
+      /* Custom Shapes */
+      .blob {
+        border-radius: 30% 70% 70% 30% / 30% 30% 70% 70%;
+        animation: blob 7s ease-in-out infinite;
+      }
+
+      @keyframes blob {
+        0%, 100% { border-radius: 30% 70% 70% 30% / 30% 30% 70% 70%; }
+        25% { border-radius: 58% 42% 75% 25% / 76% 46% 54% 24%; }
+        50% { border-radius: 50% 50% 33% 67% / 55% 27% 73% 45%; }
+        75% { border-radius: 33% 67% 58% 42% / 63% 68% 32% 37%; }
+      }
+
+      /* Glass Effect */
+      .glass {
+        background: rgba(255, 255, 255, 0.05);
+        backdrop-filter: blur(10px);
+        border: 1px solid rgba(255, 255, 255, 0.1);
+      }
+
+      .glass-dark {
+        background: rgba(15, 23, 42, 0.7);
+        backdrop-filter: blur(20px);
+        border: 1px solid rgba(255, 255, 255, 0.1);
+      }
+
+      /* Slide Transitions */
+      .slide {
+        transition: opacity 1s ease-in-out;
+      }
+
+      /* Floating Animation */
+      @keyframes float {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-20px); }
+      }
+
+      .float {
+        animation: float 6s ease-in-out infinite;
+      }
+
+      /* Card Hover Effects */
+      .card-hover {
+        transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+      }
+
+      .card-hover:hover {
+        transform: translateY(-12px) scale(1.02);
+      }
+
+      /* Gradient Text */
+      .gradient-text {
+        background: linear-gradient(135deg, #f97316 0%, #ea580c 50%, #06b6d4 100%);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+      }
+
+      /* Custom Scrollbar */
+      ::-webkit-scrollbar {
+        width: 10px;
+      }
+
+      ::-webkit-scrollbar-track {
+        background: #0f172a;
+      }
+
+      ::-webkit-scrollbar-thumb {
+        background: linear-gradient(180deg, #f97316, #ea580c);
+        border-radius: 5px;
+      }
+
+      ::-webkit-scrollbar-thumb:hover {
+        background: linear-gradient(180deg, #ea580c, #c2410c);
+      }
+
+      /* Particle Effect */
+      .particles {
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        overflow: hidden;
+        pointer-events: none;
+      }
+
+      .particle {
+        position: absolute;
+        background: rgba(249, 115, 22, 0.3);
+        border-radius: 50%;
+        animation: particleFloat 15s infinite;
+      }
+
+      @keyframes particleFloat {
+        0% {
+          transform: translateY(100vh) rotate(0deg);
+          opacity: 0;
+        }
+        10% {
+          opacity: 1;
+        }
+        90% {
+          opacity: 1;
+        }
+        100% {
+          transform: translateY(-100vh) rotate(720deg);
+          opacity: 0;
+        }
+      }
+    </style>
+  </head>
+
+  <body class="bg-dark-950 text-white antialiased overflow-x-hidden">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full top-0 z-50 transition-all duration-300" id="navbar">
+      <div class="glass-dark">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="flex justify-between items-center h-20">
+            <!-- Logo -->
+            <div class="flex-shrink-0 z-10">
+              <a href="index.html" class="flex items-center space-x-3">
+                <img src="assets/images/logo.png" alt="Logo" class="h-12 w-auto" />
+              </a>
+            </div>
+
+            <!-- Desktop Menu -->
+            <div class="hidden lg:flex items-center space-x-1">
+              <a href="index.html" class="relative px-4 py-2 text-primary-400 font-semibold group">
+                Home
+                <span class="absolute bottom-0 left-0 w-full h-0.5 bg-gradient-to-r from-primary-500 to-accent-500"></span>
+              </a>
+              <a href="about.html" class="px-4 py-2 text-white hover:text-primary-400 font-medium transition-colors duration-200">About</a>
+              <a href="services.html" class="px-4 py-2 text-white hover:text-primary-400 font-medium transition-colors duration-200">Services</a>
+              <a href="equipments.html" class="px-4 py-2 text-white hover:text-primary-400 font-medium transition-colors duration-200">Equipment</a>
+              <a href="contact.html" class="ml-4 relative px-8 py-3 bg-gradient-to-r from-primary-600 to-primary-700 text-white font-bold rounded-full overflow-hidden group">
+                <span class="relative z-10">Contact Us</span>
+                <div class="absolute inset-0 bg-gradient-to-r from-primary-700 to-primary-800 transform scale-x-0 group-hover:scale-x-100 transition-transform origin-left duration-300"></div>
+              </a>
+            </div>
+
+            <!-- Mobile Menu Button -->
+            <button class="lg:hidden text-white focus:outline-none z-10" id="mobile-menu-btn">
+              <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path id="menu-icon" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                <path id="close-icon" class="hidden" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Mobile Menu -->
+      <div class="hidden lg:hidden glass-dark border-t border-white/10" id="mobile-menu">
+        <div class="px-4 py-6 space-y-3 max-w-7xl mx-auto">
+          <a href="index.html" class="block text-primary-400 font-bold py-3 px-4 rounded-lg bg-white/5">Home</a>
+          <a href="about.html" class="block text-white hover:text-primary-400 py-3 px-4 rounded-lg hover:bg-white/5 transition-all">About</a>
+          <a href="services.html" class="block text-white hover:text-primary-400 py-3 px-4 rounded-lg hover:bg-white/5 transition-all">Services</a>
+          <a href="equipments.html" class="block text-white hover:text-primary-400 py-3 px-4 rounded-lg hover:bg-white/5 transition-all">Equipment</a>
+          <a href="contact.html" class="block bg-gradient-to-r from-primary-600 to-primary-700 text-white text-center px-6 py-4 rounded-full font-bold mt-4">Contact Us</a>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative min-h-screen flex items-center overflow-hidden pt-20">
+      <!-- Animated Background -->
+      <div class="absolute inset-0">
+        <div class="slider-wrapper relative h-full">
+          <!-- Slide 1 -->
+          <div class="slide absolute inset-0 active">
+            <img src="assets/images/equipments/17.jpeg" alt="Slide 1" class="w-full h-full object-cover" />
+            <div class="absolute inset-0 bg-gradient-to-br from-dark-950/95 via-dark-950/85 to-dark-950/70"></div>
+          </div>
+
+          <!-- Slide 2 -->
+          <div class="slide absolute inset-0">
+            <img src="assets/images/equipments/49.jpeg" alt="Slide 2" class="w-full h-full object-cover" />
+            <div class="absolute inset-0 bg-gradient-to-br from-dark-950/95 via-dark-950/85 to-dark-950/70"></div>
+          </div>
+
+          <!-- Slide 3 -->
+          <div class="slide absolute inset-0">
+            <img src="assets/images/equipments/52.jpeg" alt="Slide 3" class="w-full h-full object-cover" />
+            <div class="absolute inset-0 bg-gradient-to-br from-dark-950/95 via-dark-950/85 to-dark-950/70"></div>
+          </div>
+        </div>
+
+        <!-- Gradient Overlay -->
+        <div class="absolute inset-0 bg-gradient-to-t from-dark-950 via-transparent to-transparent"></div>
+
+        <!-- Floating Shapes -->
+        <div class="absolute top-20 left-10 w-72 h-72 bg-primary-600/20 rounded-full blur-3xl float"></div>
+        <div class="absolute bottom-20 right-10 w-96 h-96 bg-accent-600/20 rounded-full blur-3xl float" style="animation-delay: -3s;"></div>
+      </div>
+
+      <!-- Content -->
+      <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full py-20">
+        <div class="max-w-4xl">
+          <div data-aos="fade-up" data-aos-duration="1000">
+            <div class="inline-block mb-6">
+              <span class="px-4 py-2 bg-primary-600/20 border border-primary-500/50 rounded-full text-primary-400 text-sm font-semibold backdrop-blur-sm">
+                <i class="fas fa-bolt mr-2"></i>Leading Oil & Gas Solutions
+              </span>
+            </div>
+
+            <h1 class="font-display text-5xl sm:text-6xl lg:text-8xl font-black mb-6 leading-tight">
+              Engineering
+              <span class="block gradient-text">Tomorrow's Energy</span>
+            </h1>
+
+            <p class="text-xl sm:text-2xl text-gray-300 mb-10 max-w-2xl leading-relaxed">
+              Advanced engineering solutions for the oil and gas industry. Innovation, sustainability, and excellence in every project.
+            </p>
+
+            <div class="flex flex-wrap gap-4">
+              <a href="services.html" class="group relative px-8 py-4 bg-gradient-to-r from-primary-600 to-primary-700 text-white font-bold rounded-full overflow-hidden shadow-2xl shadow-primary-600/50 hover:shadow-primary-600/70 transition-all">
+                <span class="relative z-10 flex items-center">
+                  Explore Services
+                  <i class="fas fa-arrow-right ml-2 group-hover:translate-x-1 transition-transform"></i>
+                </span>
+                <div class="absolute inset-0 bg-gradient-to-r from-primary-700 to-primary-800 transform scale-x-0 group-hover:scale-x-100 transition-transform origin-left duration-300"></div>
+              </a>
+
+              <a href="contact.html" class="px-8 py-4 glass text-white font-bold rounded-full border-2 border-white/20 hover:border-primary-500/50 hover:bg-white/10 transition-all">
+                Get In Touch
+              </a>
+            </div>
+          </div>
+
+          <!-- Stats -->
+          <div class="grid grid-cols-3 gap-6 mt-16" data-aos="fade-up" data-aos-delay="200" data-aos-duration="1000">
+            <div class="glass p-6 rounded-2xl border border-white/10">
+              <div class="font-display text-4xl font-bold text-primary-400 mb-2">
+                <span class="counter" data-target="98">0</span>%
+              </div>
+              <p class="text-gray-400 text-sm font-medium">Client Satisfaction</p>
+            </div>
+
+            <div class="glass p-6 rounded-2xl border border-white/10">
+              <div class="font-display text-4xl font-bold text-primary-400 mb-2">
+                <span class="counter" data-target="100">0</span>+
+              </div>
+              <p class="text-gray-400 text-sm font-medium">Projects Completed</p>
+            </div>
+
+            <div class="glass p-6 rounded-2xl border border-white/10">
+              <div class="font-display text-4xl font-bold text-primary-400 mb-2">
+                <span class="counter" data-target="10">0</span>+
+              </div>
+              <p class="text-gray-400 text-sm font-medium">Years Experience</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Scroll Indicator -->
+      <div class="absolute bottom-8 left-1/2 -translate-x-1/2 z-10">
+        <div class="flex flex-col items-center gap-2 animate-bounce">
+          <span class="text-gray-400 text-sm font-medium">Scroll Down</span>
+          <i class="fas fa-chevron-down text-primary-400"></i>
+        </div>
+      </div>
+
+      <!-- Slider Navigation -->
+      <div class="absolute bottom-8 right-8 z-10 flex items-center gap-4">
+        <button class="w-12 h-12 glass rounded-full flex items-center justify-center hover:bg-white/10 transition-all" id="prevBtn">
+          <i class="fas fa-chevron-left text-white"></i>
+        </button>
+        <div class="flex gap-2">
+          <button class="indicator w-2 h-2 rounded-full bg-white/40 hover:bg-white transition-all active"></button>
+          <button class="indicator w-2 h-2 rounded-full bg-white/40 hover:bg-white transition-all"></button>
+          <button class="indicator w-2 h-2 rounded-full bg-white/40 hover:bg-white transition-all"></button>
+        </div>
+        <button class="w-12 h-12 glass rounded-full flex items-center justify-center hover:bg-white/10 transition-all" id="nextBtn">
+          <i class="fas fa-chevron-right text-white"></i>
+        </button>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="relative py-32 overflow-hidden">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-2 gap-16 items-center">
+          <div data-aos="fade-right" data-aos-duration="1000">
+            <div class="relative">
+              <div class="absolute -inset-4 bg-gradient-to-r from-primary-600/20 to-accent-600/20 rounded-3xl blur-2xl"></div>
+              <img src="assets/images/equipments/51.jpeg" alt="About" class="relative rounded-3xl shadow-2xl w-full" />
+
+              <!-- Floating Card -->
+              <div class="absolute -bottom-8 -right-8 glass-dark p-6 rounded-2xl border border-white/20 max-w-xs">
+                <div class="flex items-center gap-4">
+                  <div class="w-12 h-12 bg-primary-600 rounded-xl flex items-center justify-center">
+                    <i class="fas fa-award text-white text-xl"></i>
+                  </div>
+                  <div>
+                    <p class="font-bold text-white">ISO Certified</p>
+                    <p class="text-sm text-gray-400">Quality Assured</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div data-aos="fade-left" data-aos-duration="1000">
+            <div class="inline-block mb-4">
+              <span class="px-4 py-2 bg-primary-600/20 border border-primary-500/50 rounded-full text-primary-400 text-sm font-bold">
+                ABOUT COMPANY
+              </span>
+            </div>
+
+            <h2 class="font-display text-4xl lg:text-6xl font-black text-white mb-6 leading-tight">
+              Pioneering The
+              <span class="gradient-text"> Future Of Energy</span>
+            </h2>
+
+            <p class="text-lg text-gray-300 leading-relaxed mb-8">
+              At Peniel Petroserve Limited, we're not just engineering solutions; we're engineering a brighter future for the oil and gas sector. Our commitment to innovation, sustainability, and excellence drives us to deliver services that meet today's challenges and pave the way for a sustainable tomorrow.
+            </p>
+
+            <div class="space-y-6 mb-10">
+              <div class="flex items-start gap-4 group">
+                <div class="flex-shrink-0 w-14 h-14 bg-gradient-to-br from-primary-600 to-primary-700 rounded-2xl flex items-center justify-center shadow-lg shadow-primary-600/50 group-hover:scale-110 transition-transform">
+                  <i class="fas fa-microchip text-white text-xl"></i>
+                </div>
+                <div>
+                  <h3 class="font-bold text-white text-xl mb-2">Leading-edge Technology</h3>
+                  <p class="text-gray-400">Cutting-edge solutions powered by the latest innovations in engineering and technology.</p>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-4 group">
+                <div class="flex-shrink-0 w-14 h-14 bg-gradient-to-br from-accent-600 to-accent-700 rounded-2xl flex items-center justify-center shadow-lg shadow-accent-600/50 group-hover:scale-110 transition-transform">
+                  <i class="fas fa-leaf text-white text-xl"></i>
+                </div>
+                <div>
+                  <h3 class="font-bold text-white text-xl mb-2">Environmental Responsibility</h3>
+                  <p class="text-gray-400">Sustainable practices that minimize impact while maximizing efficiency.</p>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-4 group">
+                <div class="flex-shrink-0 w-14 h-14 bg-gradient-to-br from-primary-600 to-accent-600 rounded-2xl flex items-center justify-center shadow-lg shadow-primary-600/50 group-hover:scale-110 transition-transform">
+                  <i class="fas fa-cogs text-white text-xl"></i>
+                </div>
+                <div>
+                  <h3 class="font-bold text-white text-xl mb-2">Bespoke Solutions</h3>
+                  <p class="text-gray-400">Tailored engineering services designed specifically for your unique requirements.</p>
+                </div>
+              </div>
+            </div>
+
+            <a href="about.html" class="inline-flex items-center gap-2 px-8 py-4 bg-gradient-to-r from-primary-600 to-primary-700 text-white font-bold rounded-full shadow-xl shadow-primary-600/50 hover:shadow-primary-600/70 hover:scale-105 transition-all">
+              Learn More About Us
+              <i class="fas fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="relative py-32 overflow-hidden">
+      <!-- Background Elements -->
+      <div class="absolute inset-0 bg-gradient-to-b from-transparent via-primary-950/10 to-transparent"></div>
+
+      <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-16" data-aos="fade-up" data-aos-duration="1000">
+          <div class="inline-block mb-4">
+            <span class="px-4 py-2 bg-primary-600/20 border border-primary-500/50 rounded-full text-primary-400 text-sm font-bold">
+              OUR SERVICES
+            </span>
+          </div>
+
+          <h2 class="font-display text-4xl lg:text-6xl font-black text-white mb-6">
+            World-Class Engineering
+            <span class="block gradient-text">Services</span>
+          </h2>
+
+          <p class="text-xl text-gray-400 max-w-3xl mx-auto">
+            Comprehensive solutions tailored to meet the dynamic needs of the oil and gas industry.
+          </p>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-8">
+          <!-- Service 1 -->
+          <div class="group card-hover" data-aos="fade-up" data-aos-delay="100" data-aos-duration="1000">
+            <div class="relative h-full glass-dark p-8 rounded-3xl border border-white/10 overflow-hidden">
+              <div class="absolute top-0 right-0 w-32 h-32 bg-primary-600/20 rounded-full blur-3xl"></div>
+
+              <div class="relative">
+                <div class="w-16 h-16 bg-gradient-to-br from-primary-600 to-primary-700 rounded-2xl flex items-center justify-center mb-6 shadow-lg shadow-primary-600/50">
+                  <i class="fas fa-tools text-white text-2xl"></i>
+                </div>
+
+                <h3 class="font-display text-2xl font-bold text-white mb-4">
+                  Mechanical Fabrication
+                </h3>
+
+                <p class="text-gray-400 mb-6 leading-relaxed">
+                  Expert fabrication services including carbon steel, stainless steel, and GRE piping systems designed to industry standards.
+                </p>
+
+                <a href="services.html" class="inline-flex items-center gap-2 text-primary-400 font-bold group-hover:gap-4 transition-all">
+                  Learn More
+                  <i class="fas fa-arrow-right"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Service 2 -->
+          <div class="group card-hover" data-aos="fade-up" data-aos-delay="200" data-aos-duration="1000">
+            <div class="relative h-full glass-dark p-8 rounded-3xl border border-white/10 overflow-hidden">
+              <div class="absolute top-0 right-0 w-32 h-32 bg-accent-600/20 rounded-full blur-3xl"></div>
+
+              <div class="relative">
+                <div class="w-16 h-16 bg-gradient-to-br from-accent-600 to-accent-700 rounded-2xl flex items-center justify-center mb-6 shadow-lg shadow-accent-600/50">
+                  <i class="fas fa-shield-alt text-white text-2xl"></i>
+                </div>
+
+                <h3 class="font-display text-2xl font-bold text-white mb-4">
+                  Corrosion Control
+                </h3>
+
+                <p class="text-gray-400 mb-6 leading-relaxed">
+                  Comprehensive corrosion control solutions using advanced blasting techniques and protective coatings to specification.
+                </p>
+
+                <a href="services.html" class="inline-flex items-center gap-2 text-primary-400 font-bold group-hover:gap-4 transition-all">
+                  Learn More
+                  <i class="fas fa-arrow-right"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Service 3 -->
+          <div class="group card-hover" data-aos="fade-up" data-aos-delay="300" data-aos-duration="1000">
+            <div class="relative h-full glass-dark p-8 rounded-3xl border border-white/10 overflow-hidden">
+              <div class="absolute top-0 right-0 w-32 h-32 bg-primary-600/20 rounded-full blur-3xl"></div>
+
+              <div class="relative">
+                <div class="w-16 h-16 bg-gradient-to-br from-primary-600 to-accent-600 rounded-2xl flex items-center justify-center mb-6 shadow-lg shadow-primary-600/50">
+                  <i class="fas fa-boxes text-white text-2xl"></i>
+                </div>
+
+                <h3 class="font-display text-2xl font-bold text-white mb-4">
+                  Material Supplies
+                </h3>
+
+                <p class="text-gray-400 mb-6 leading-relaxed">
+                  Complete supply solutions for marine hardware, equipment, oil tools, and safety materials with responsive service.
+                </p>
+
+                <a href="services.html" class="inline-flex items-center gap-2 text-primary-400 font-bold group-hover:gap-4 transition-all">
+                  Learn More
+                  <i class="fas fa-arrow-right"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Equipment Showcase -->
+    <section class="relative py-32 overflow-hidden">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-16" data-aos="fade-up" data-aos-duration="1000">
+          <div class="inline-block mb-4">
+            <span class="px-4 py-2 bg-primary-600/20 border border-primary-500/50 rounded-full text-primary-400 text-sm font-bold">
+              EQUIPMENT
+            </span>
+          </div>
+
+          <h2 class="font-display text-4xl lg:text-6xl font-black text-white mb-6">
+            Premium Equipment
+            <span class="block gradient-text">For Lease</span>
+          </h2>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-8 mb-12">
+          <!-- Equipment 1 -->
+          <div class="group relative overflow-hidden rounded-3xl" data-aos="fade-up" data-aos-delay="100" data-aos-duration="1000">
+            <div class="aspect-[4/3] overflow-hidden">
+              <img src="assets/images/equipments/67.jpeg" alt="Fork Lift" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
+            </div>
+            <div class="absolute inset-0 bg-gradient-to-t from-dark-950 via-dark-950/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+            <div class="absolute inset-0 flex flex-col justify-end p-6 translate-y-4 group-hover:translate-y-0 transition-transform duration-300">
+              <span class="text-primary-400 text-sm font-bold mb-2">EQUIPMENT</span>
+              <h3 class="text-white text-2xl font-bold mb-3">Fork Lift</h3>
+              <a href="equipments.html" class="inline-flex items-center gap-2 text-white font-bold opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                View Details
+                <i class="fas fa-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Equipment 2 -->
+          <div class="group relative overflow-hidden rounded-3xl" data-aos="fade-up" data-aos-delay="200" data-aos-duration="1000">
+            <div class="aspect-[4/3] overflow-hidden">
+              <img src="assets/images/equipments/55.jpeg" alt="Generator" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
+            </div>
+            <div class="absolute inset-0 bg-gradient-to-t from-dark-950 via-dark-950/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+            <div class="absolute inset-0 flex flex-col justify-end p-6 translate-y-4 group-hover:translate-y-0 transition-transform duration-300">
+              <span class="text-primary-400 text-sm font-bold mb-2">EQUIPMENT</span>
+              <h3 class="text-white text-2xl font-bold mb-3">Sound-proof Generator</h3>
+              <a href="equipments.html" class="inline-flex items-center gap-2 text-white font-bold opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                View Details
+                <i class="fas fa-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Equipment 3 -->
+          <div class="group relative overflow-hidden rounded-3xl" data-aos="fade-up" data-aos-delay="300" data-aos-duration="1000">
+            <div class="aspect-[4/3] overflow-hidden">
+              <img src="assets/images/equipments/49.jpeg" alt="Crane" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
+            </div>
+            <div class="absolute inset-0 bg-gradient-to-t from-dark-950 via-dark-950/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+            <div class="absolute inset-0 flex flex-col justify-end p-6 translate-y-4 group-hover:translate-y-0 transition-transform duration-300">
+              <span class="text-primary-400 text-sm font-bold mb-2">EQUIPMENT</span>
+              <h3 class="text-white text-2xl font-bold mb-3">Industrial Crane</h3>
+              <a href="equipments.html" class="inline-flex items-center gap-2 text-white font-bold opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                View Details
+                <i class="fas fa-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Equipment Grid -->
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mb-12">
+          <div class="group relative aspect-square overflow-hidden rounded-2xl" data-aos="fade-up" data-aos-delay="100">
+            <img src="assets/images/equipments/17.jpeg" alt="Equipment" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
+            <div class="absolute inset-0 bg-gradient-to-t from-dark-950/80 to-transparent flex items-end p-4">
+              <p class="text-white font-bold text-sm">85ton Hydraulic Winch</p>
+            </div>
+          </div>
+
+          <div class="group relative aspect-square overflow-hidden rounded-2xl" data-aos="fade-up" data-aos-delay="150">
+            <img src="assets/images/equipments/52.jpeg" alt="Equipment" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
+            <div class="absolute inset-0 bg-gradient-to-t from-dark-950/80 to-transparent flex items-end p-4">
+              <p class="text-white font-bold text-sm">Spooling Winch</p>
+            </div>
+          </div>
+
+          <div class="group relative aspect-square overflow-hidden rounded-2xl" data-aos="fade-up" data-aos-delay="200">
+            <img src="assets/images/equipments/corr.jpeg" alt="Equipment" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
+            <div class="absolute inset-0 bg-gradient-to-t from-dark-950/80 to-transparent flex items-end p-4">
+              <p class="text-white font-bold text-sm">Corrosion Control</p>
+            </div>
+          </div>
+
+          <div class="group relative aspect-square overflow-hidden rounded-2xl" data-aos="fade-up" data-aos-delay="250">
+            <img src="assets/images/equipments/72.jpeg" alt="Equipment" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
+            <div class="absolute inset-0 bg-gradient-to-t from-dark-950/80 to-transparent"></div>
+          </div>
+
+          <div class="group relative aspect-square overflow-hidden rounded-2xl" data-aos="fade-up" data-aos-delay="100">
+            <img src="assets/images/equipments/91.jpeg" alt="Equipment" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
+            <div class="absolute inset-0 bg-gradient-to-t from-dark-950/80 to-transparent"></div>
+          </div>
+
+          <div class="group relative aspect-square overflow-hidden rounded-2xl" data-aos="fade-up" data-aos-delay="150">
+            <img src="assets/images/equipments/92.jpeg" alt="Equipment" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
+            <div class="absolute inset-0 bg-gradient-to-t from-dark-950/80 to-transparent"></div>
+          </div>
+
+          <div class="group relative aspect-square overflow-hidden rounded-2xl" data-aos="fade-up" data-aos-delay="200">
+            <img src="assets/images/equipments/93.jpeg" alt="Equipment" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
+            <div class="absolute inset-0 bg-gradient-to-t from-dark-950/80 to-transparent"></div>
+          </div>
+
+          <div class="group relative aspect-square overflow-hidden rounded-2xl bg-gradient-to-br from-primary-600 to-primary-800 flex items-center justify-center" data-aos="fade-up" data-aos-delay="250">
+            <a href="equipments.html" class="text-center">
+              <i class="fas fa-plus text-white text-3xl mb-4"></i>
+              <p class="text-white font-bold">View All<br/>Equipment</p>
+            </a>
+          </div>
+        </div>
+
+        <div class="text-center" data-aos="fade-up" data-aos-duration="1000">
+          <a href="equipments.html" class="inline-flex items-center gap-2 px-8 py-4 bg-gradient-to-r from-primary-600 to-primary-700 text-white font-bold rounded-full shadow-xl shadow-primary-600/50 hover:shadow-primary-600/70 hover:scale-105 transition-all">
+            View Full Catalog
+            <i class="fas fa-arrow-right"></i>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="relative py-32 overflow-hidden">
+      <img src="assets/images/equipments/63.jpeg" alt="Background" class="absolute inset-0 w-full h-full object-cover" />
+      <div class="absolute inset-0 bg-gradient-to-r from-dark-950 via-dark-950/95 to-dark-950/80"></div>
+
+      <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-4xl" data-aos="fade-up" data-aos-duration="1000">
+          <div class="inline-block mb-6">
+            <span class="px-4 py-2 bg-primary-600/20 border border-primary-500/50 rounded-full text-primary-400 text-sm font-bold backdrop-blur-sm">
+              GET STARTED
+            </span>
+          </div>
+
+          <h2 class="font-display text-4xl lg:text-6xl font-black text-white mb-6 leading-tight">
+            Ready to Transform
+            <span class="block gradient-text">Your Project?</span>
+          </h2>
+
+          <p class="text-xl text-gray-300 mb-10 max-w-2xl">
+            Let's discuss how our engineering expertise can bring your vision to life. Get in touch with our team today.
+          </p>
+
+          <div class="flex flex-wrap gap-4">
+            <a href="contact.html" class="inline-flex items-center gap-2 px-8 py-4 bg-gradient-to-r from-primary-600 to-primary-700 text-white font-bold rounded-full shadow-2xl shadow-primary-600/50 hover:shadow-primary-600/70 hover:scale-105 transition-all">
+              Get Consultation
+              <i class="fas fa-arrow-right"></i>
+            </a>
+
+            <a href="tel:+2348172750582" class="inline-flex items-center gap-2 px-8 py-4 glass text-white font-bold rounded-full border-2 border-white/20 hover:border-primary-500/50 hover:bg-white/10 transition-all">
+              <i class="fas fa-phone"></i>
+              Call Us Now
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="relative py-32 overflow-hidden">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-16" data-aos="fade-up" data-aos-duration="1000">
+          <div class="inline-block mb-4">
+            <span class="px-4 py-2 bg-primary-600/20 border border-primary-500/50 rounded-full text-primary-400 text-sm font-bold">
+              TESTIMONIALS
+            </span>
+          </div>
+
+          <h2 class="font-display text-4xl lg:text-6xl font-black text-white mb-6">
+            What Our Clients
+            <span class="block gradient-text">Are Saying</span>
+          </h2>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-8">
+          <div class="glass-dark p-8 rounded-3xl border border-white/10 card-hover" data-aos="fade-up" data-aos-delay="100" data-aos-duration="1000">
+            <div class="flex gap-1 mb-6">
+              <i class="fas fa-star text-primary-500"></i>
+              <i class="fas fa-star text-primary-500"></i>
+              <i class="fas fa-star text-primary-500"></i>
+              <i class="fas fa-star text-primary-500"></i>
+              <i class="fas fa-star text-primary-500"></i>
+            </div>
+
+            <p class="text-gray-300 leading-relaxed mb-8 italic">
+              "Peniel Petroserve's innovative approach enhanced our operational efficiency and significantly reduced our environmental footprint. Truly phenomenal results."
+            </p>
+
+            <div class="flex items-center gap-4">
+              <div class="w-14 h-14 rounded-full bg-gradient-to-br from-primary-600 to-primary-700 flex items-center justify-center text-white font-bold text-lg shadow-lg">
+                AR
+              </div>
+              <div>
+                <p class="font-bold text-white">Alex Richardson</p>
+                <p class="text-sm text-gray-400">Project Manager</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="glass-dark p-8 rounded-3xl border border-white/10 card-hover" data-aos="fade-up" data-aos-delay="200" data-aos-duration="1000">
+            <div class="flex gap-1 mb-6">
+              <i class="fas fa-star text-primary-500"></i>
+              <i class="fas fa-star text-primary-500"></i>
+              <i class="fas fa-star text-primary-500"></i>
+              <i class="fas fa-star text-primary-500"></i>
+              <i class="fas fa-star text-primary-500"></i>
+            </div>
+
+            <p class="text-gray-300 leading-relaxed mb-8 italic">
+              "From consultation to implementation, they exceeded expectations. Their tailored solutions set a new standard for engineering service providers."
+            </p>
+
+            <div class="flex items-center gap-4">
+              <div class="w-14 h-14 rounded-full bg-gradient-to-br from-accent-600 to-accent-700 flex items-center justify-center text-white font-bold text-lg shadow-lg">
+                SJ
+              </div>
+              <div>
+                <p class="font-bold text-white">Samantha Johnson</p>
+                <p class="text-sm text-gray-400">Operations Director</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="glass-dark p-8 rounded-3xl border border-white/10 card-hover" data-aos="fade-up" data-aos-delay="300" data-aos-duration="1000">
+            <div class="flex gap-1 mb-6">
+              <i class="fas fa-star text-primary-500"></i>
+              <i class="fas fa-star text-primary-500"></i>
+              <i class="fas fa-star text-primary-500"></i>
+              <i class="fas fa-star text-primary-500"></i>
+              <i class="fas fa-star text-primary-500"></i>
+            </div>
+
+            <p class="text-gray-300 leading-relaxed mb-8 italic">
+              "Unparalleled expertise and professionalism. Their innovative strategies ensured seamless execution of our challenging pipeline project."
+            </p>
+
+            <div class="flex items-center gap-4">
+              <div class="w-14 h-14 rounded-full bg-gradient-to-br from-primary-600 to-accent-600 flex items-center justify-center text-white font-bold text-lg shadow-lg">
+                MT
+              </div>
+              <div>
+                <p class="font-bold text-white">Michael Thompson</p>
+                <p class="text-sm text-gray-400">Technical Lead</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="relative py-32 overflow-hidden">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-2 gap-16 items-center">
+          <div data-aos="fade-right" data-aos-duration="1000">
+            <div class="inline-block mb-6">
+              <span class="px-4 py-2 bg-primary-600/20 border border-primary-500/50 rounded-full text-primary-400 text-sm font-bold">
+                FAQ
+              </span>
+            </div>
+
+            <h2 class="font-display text-4xl lg:text-5xl font-black text-white mb-6">
+              Got Questions?
+              <span class="block gradient-text">We've Got Answers</span>
+            </h2>
+
+            <p class="text-lg text-gray-300 leading-relaxed mb-10">
+              With years of experience in the industry, our team of experts is dedicated to delivering exceptional services tailored to your specific needs.
+            </p>
+
+            <div class="space-y-4">
+              <div class="glass-dark rounded-2xl border border-white/10 overflow-hidden">
+                <button class="faq-button w-full flex items-center justify-between p-6 text-left hover:bg-white/5 transition-colors">
+                  <span class="font-bold text-white">Can I rent equipment for short-term projects?</span>
+                  <i class="fas fa-plus text-primary-400 transition-transform"></i>
+                </button>
+                <div class="faq-content hidden px-6 pb-6">
+                  <p class="text-gray-400">Yes, we offer flexible rental options for projects of any duration, from short-term needs to long-term contracts.</p>
+                </div>
+              </div>
+
+              <div class="glass-dark rounded-2xl border border-white/10 overflow-hidden">
+                <button class="faq-button w-full flex items-center justify-between p-6 text-left hover:bg-white/5 transition-colors">
+                  <span class="font-bold text-white">How quickly can you procure materials?</span>
+                  <i class="fas fa-plus text-primary-400 transition-transform"></i>
+                </button>
+                <div class="faq-content hidden px-6 pb-6">
+                  <p class="text-gray-400">Our procurement process is efficient and ensures timely delivery of materials to keep your project on schedule.</p>
+                </div>
+              </div>
+
+              <div class="glass-dark rounded-2xl border border-white/10 overflow-hidden">
+                <button class="faq-button w-full flex items-center justify-between p-6 text-left hover:bg-white/5 transition-colors">
+                  <span class="font-bold text-white">Do you provide on-site services?</span>
+                  <i class="fas fa-plus text-primary-400 transition-transform"></i>
+                </button>
+                <div class="faq-content hidden px-6 pb-6">
+                  <p class="text-gray-400">Yes, we offer comprehensive on-site services including corrosion control, fabrication, and technical support.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div data-aos="fade-left" data-aos-duration="1000">
+            <div class="relative">
+              <div class="absolute -inset-4 bg-gradient-to-r from-primary-600/20 to-accent-600/20 rounded-3xl blur-3xl"></div>
+              <img src="assets/images/equipments/8.jpeg" alt="FAQ" class="relative rounded-3xl shadow-2xl w-full" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="relative pt-20 pb-10 border-t border-white/10">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid md:grid-cols-12 gap-12 mb-16">
+          <!-- Company Info -->
+          <div class="md:col-span-5">
+            <img src="assets/images/logo.png" alt="Logo" class="h-12 mb-6" />
+            <p class="text-gray-400 leading-relaxed mb-6">
+              Leading provider of advanced engineering solutions for the oil and gas industry. Excellence, innovation, and sustainability in every project.
+            </p>
+            <div class="flex gap-3">
+              <a href="#" class="w-12 h-12 rounded-full glass border border-white/10 flex items-center justify-center hover:bg-primary-600 hover:border-primary-600 transition-all">
+                <i class="fab fa-facebook-f text-white"></i>
+              </a>
+              <a href="#" class="w-12 h-12 rounded-full glass border border-white/10 flex items-center justify-center hover:bg-primary-600 hover:border-primary-600 transition-all">
+                <i class="fab fa-twitter text-white"></i>
+              </a>
+              <a href="#" class="w-12 h-12 rounded-full glass border border-white/10 flex items-center justify-center hover:bg-primary-600 hover:border-primary-600 transition-all">
+                <i class="fab fa-instagram text-white"></i>
+              </a>
+              <a href="#" class="w-12 h-12 rounded-full glass border border-white/10 flex items-center justify-center hover:bg-primary-600 hover:border-primary-600 transition-all">
+                <i class="fab fa-linkedin-in text-white"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Quick Links -->
+          <div class="md:col-span-2">
+            <h3 class="font-display text-white text-lg font-bold mb-6">Quick Links</h3>
+            <ul class="space-y-3">
+              <li><a href="index.html" class="text-gray-400 hover:text-primary-400 transition-colors">Home</a></li>
+              <li><a href="about.html" class="text-gray-400 hover:text-primary-400 transition-colors">About Us</a></li>
+              <li><a href="services.html" class="text-gray-400 hover:text-primary-400 transition-colors">Services</a></li>
+              <li><a href="equipments.html" class="text-gray-400 hover:text-primary-400 transition-colors">Equipment</a></li>
+              <li><a href="contact.html" class="text-gray-400 hover:text-primary-400 transition-colors">Contact</a></li>
+            </ul>
+          </div>
+
+          <!-- Services -->
+          <div class="md:col-span-2">
+            <h3 class="font-display text-white text-lg font-bold mb-6">Services</h3>
+            <ul class="space-y-3">
+              <li><a href="services.html" class="text-gray-400 hover:text-primary-400 transition-colors">Fabrication</a></li>
+              <li><a href="services.html" class="text-gray-400 hover:text-primary-400 transition-colors">Corrosion Control</a></li>
+              <li><a href="services.html" class="text-gray-400 hover:text-primary-400 transition-colors">Material Supply</a></li>
+              <li><a href="services.html" class="text-gray-400 hover:text-primary-400 transition-colors">Equipment Lease</a></li>
+            </ul>
+          </div>
+
+          <!-- Newsletter -->
+          <div class="md:col-span-3">
+            <h3 class="font-display text-white text-lg font-bold mb-6">Stay Updated</h3>
+            <p class="text-gray-400 mb-4">Subscribe to our newsletter</p>
+            <form class="mb-6">
+              <div class="flex gap-2">
+                <input type="email" placeholder="Your email" class="flex-1 px-4 py-3 rounded-xl glass-dark border border-white/10 focus:border-primary-500 focus:outline-none text-white placeholder-gray-500" />
+                <button type="submit" class="px-6 py-3 bg-gradient-to-r from-primary-600 to-primary-700 text-white font-bold rounded-xl hover:scale-105 transition-transform">
+                  <i class="fas fa-paper-plane"></i>
+                </button>
+              </div>
+            </form>
+            <div class="space-y-3 text-sm">
+              <p class="flex items-center gap-2 text-gray-400">
+                <i class="fas fa-envelope text-primary-400"></i>
+                info@penielpetroserve.com
+              </p>
+              <p class="flex items-center gap-2 text-gray-400">
+                <i class="fas fa-phone text-primary-400"></i>
+                +234 817 2750 582
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Footer Bottom -->
+        <div class="pt-8 border-t border-white/10 flex flex-col md:flex-row justify-between items-center gap-4">
+          <p class="text-gray-400 text-sm">
+            &copy; 2024 <a href="index.html" class="text-primary-400 hover:text-primary-300">Peniel Petroserve Limited</a>. All rights reserved.
+          </p>
+          <div class="flex gap-6 text-sm">
+            <a href="#" class="text-gray-400 hover:text-primary-400 transition-colors">Privacy Policy</a>
+            <a href="#" class="text-gray-400 hover:text-primary-400 transition-colors">Terms of Service</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Scroll to Top -->
+    <button id="scrollTop" class="fixed bottom-8 right-8 w-14 h-14 bg-gradient-to-r from-primary-600 to-primary-700 text-white rounded-full shadow-2xl hover:scale-110 transition-all opacity-0 invisible z-50">
+      <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- AOS Animation Script -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <script>
+      // Initialize AOS
+      AOS.init({
+        duration: 1000,
+        once: true,
+        offset: 100,
+        easing: 'ease-out-cubic'
+      });
+
+      // Mobile Menu Toggle
+      const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+      const mobileMenu = document.getElementById('mobile-menu');
+      const menuIcon = document.getElementById('menu-icon');
+      const closeIcon = document.getElementById('close-icon');
+
+      mobileMenuBtn.addEventListener('click', () => {
+        mobileMenu.classList.toggle('hidden');
+        menuIcon.classList.toggle('hidden');
+        closeIcon.classList.toggle('hidden');
+      });
+
+      // Hero Slider
+      const slides = document.querySelectorAll('.slide');
+      const indicators = document.querySelectorAll('.indicator');
+      const prevBtn = document.getElementById('prevBtn');
+      const nextBtn = document.getElementById('nextBtn');
+      let currentSlide = 0;
+      let slideInterval;
+
+      function showSlide(n) {
+        slides.forEach(slide => {
+          slide.classList.remove('active');
+          slide.style.opacity = '0';
+        });
+        indicators.forEach(indicator => {
+          indicator.classList.remove('active');
+          indicator.classList.remove('bg-white');
+          indicator.classList.add('bg-white/40');
+        });
+
+        currentSlide = (n + slides.length) % slides.length;
+        slides[currentSlide].classList.add('active');
+        slides[currentSlide].style.opacity = '1';
+        indicators[currentSlide].classList.add('active', 'bg-white');
+        indicators[currentSlide].classList.remove('bg-white/40');
+      }
+
+      function nextSlide() {
+        showSlide(currentSlide + 1);
+      }
+
+      function prevSlide() {
+        showSlide(currentSlide - 1);
+      }
+
+      function startSlideShow() {
+        slideInterval = setInterval(nextSlide, 5000);
+      }
+
+      function resetSlideShow() {
+        clearInterval(slideInterval);
+        startSlideShow();
+      }
+
+      prevBtn.addEventListener('click', () => {
+        prevSlide();
+        resetSlideShow();
+      });
+
+      nextBtn.addEventListener('click', () => {
+        nextSlide();
+        resetSlideShow();
+      });
+
+      indicators.forEach((indicator, index) => {
+        indicator.addEventListener('click', () => {
+          showSlide(index);
+          resetSlideShow();
+        });
+      });
+
+      // Initial setup
+      slides.forEach((slide, index) => {
+        if (index !== 0) slide.style.opacity = '0';
+      });
+
+      startSlideShow();
+
+      // Counter Animation
+      const counters = document.querySelectorAll('.counter');
+
+      const animateCounter = (counter) => {
+        const target = parseInt(counter.getAttribute('data-target'));
+        const duration = 2000;
+        const increment = target / (duration / 16);
+        let current = 0;
+
+        const updateCounter = () => {
+          current += increment;
+          if (current < target) {
+            counter.textContent = Math.ceil(current);
+            requestAnimationFrame(updateCounter);
+          } else {
+            counter.textContent = target;
+          }
+        };
+
+        updateCounter();
+      };
+
+      const counterObserver = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            animateCounter(entry.target);
+            counterObserver.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.5 });
+
+      counters.forEach(counter => counterObserver.observe(counter));
+
+      // FAQ Toggle
+      const faqButtons = document.querySelectorAll('.faq-button');
+
+      faqButtons.forEach(button => {
+        button.addEventListener('click', () => {
+          const content = button.nextElementSibling;
+          const icon = button.querySelector('i');
+          const isOpen = !content.classList.contains('hidden');
+
+          // Close all FAQs
+          faqButtons.forEach(btn => {
+            const btnContent = btn.nextElementSibling;
+            const btnIcon = btn.querySelector('i');
+            btnContent.classList.add('hidden');
+            btnIcon.classList.remove('fa-minus');
+            btnIcon.classList.add('fa-plus');
+            btnIcon.style.transform = 'rotate(0deg)';
+          });
+
+          // Toggle clicked FAQ
+          if (!isOpen) {
+            content.classList.remove('hidden');
+            icon.classList.remove('fa-plus');
+            icon.classList.add('fa-minus');
+            icon.style.transform = 'rotate(180deg)';
+          }
+        });
+      });
+
+      // Scroll to Top
+      const scrollTopBtn = document.getElementById('scrollTop');
+
+      window.addEventListener('scroll', () => {
+        if (window.pageYOffset > 300) {
+          scrollTopBtn.classList.remove('opacity-0', 'invisible');
+        } else {
+          scrollTopBtn.classList.add('opacity-0', 'invisible');
+        }
+      });
+
+      scrollTopBtn.addEventListener('click', () => {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      });
+
+      // Navbar scroll effect
+      const navbar = document.getElementById('navbar');
+
+      window.addEventListener('scroll', () => {
+        if (window.pageYOffset > 50) {
+          navbar.style.backdropFilter = 'blur(20px)';
+        } else {
+          navbar.style.backdropFilter = 'blur(10px)';
+        }
+      });
+    </script>
+  </body>
+</html>
