@@ -63,6 +63,17 @@
         -webkit-background-clip: text;
         -webkit-text-fill-color: transparent;
       }
+      .equipment-item {
+        cursor: pointer;
+      }
+      #equipmentModal {
+        backdrop-filter: blur(10px);
+      }
+      #equipmentModal img {
+        max-height: 80vh;
+        max-width: 90vw;
+        object-fit: contain;
+      }
     </style>
   </head>
   <body class="bg-dark-950 text-white antialiased overflow-x-hidden">
@@ -71,9 +82,10 @@
       <div class="glass-dark">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div class="flex justify-between items-center h-20">
-            <a href="index.html"
-              ><img src="assets/images/logo.png" alt="Logo" class="h-12"
-            /></a>
+            <a href="index.html" class="flex items-center space-x-3">
+              <img src="assets/images/logo.png" alt="Logo" class="h-12" />
+              <h3 class="text-lg font-bold">Peniel Petroserve LTD</h3>
+            </a>
             <div class="hidden lg:flex items-center space-x-1">
               <a
                 href="index.html"
@@ -169,7 +181,7 @@
         class="absolute inset-0 w-full h-full object-cover"
       />
       <div
-        class="absolute inset-0 bg-gradient-to-br from-dark-950/95 via-dark-950/85 to-dark-950/70"
+        class="absolute inset-0 bg-gradient-to-br from-dark-950/75 via-dark-950/50 to-dark-950/70"
       ></div>
       <div class="relative z-10 text-center" data-aos="fade-up">
         <span
@@ -206,12 +218,17 @@
           </p>
         </div>
 
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div
+          class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6"
+          id="equipmentGrid"
+        >
           <!-- Equipment Items -->
           <div
-            class="group relative overflow-hidden rounded-2xl"
+            class="group relative overflow-hidden rounded-2xl equipment-item"
             data-aos="fade-up"
             data-aos-delay="50"
+            data-equipment-img="assets/images/equipments/67.jpeg"
+            data-equipment-name="15Ton CAT Forklift"
           >
             <div class="aspect-[4/3]">
               <img
@@ -228,7 +245,7 @@
           </div>
 
           <div
-            class="group relative overflow-hidden rounded-2xl"
+            class="group relative overflow-hidden rounded-2xl equipment-item"
             data-aos="fade-up"
             data-aos-delay="100"
           >
@@ -249,7 +266,7 @@
           </div>
 
           <div
-            class="group relative overflow-hidden rounded-2xl"
+            class="group relative overflow-hidden rounded-2xl equipment-item"
             data-aos="fade-up"
             data-aos-delay="150"
           >
@@ -270,7 +287,7 @@
           </div>
 
           <div
-            class="group relative overflow-hidden rounded-2xl"
+            class="group relative overflow-hidden rounded-2xl equipment-item"
             data-aos="fade-up"
             data-aos-delay="50"
           >
@@ -289,7 +306,7 @@
           </div>
 
           <div
-            class="group relative overflow-hidden rounded-2xl"
+            class="group relative overflow-hidden rounded-2xl equipment-item"
             data-aos="fade-up"
             data-aos-delay="100"
           >
@@ -308,7 +325,7 @@
           </div>
 
           <div
-            class="group relative overflow-hidden rounded-2xl"
+            class="group relative overflow-hidden rounded-2xl equipment-item"
             data-aos="fade-up"
             data-aos-delay="150"
           >
@@ -327,7 +344,7 @@
           </div>
 
           <div
-            class="group relative overflow-hidden rounded-2xl"
+            class="group relative overflow-hidden rounded-2xl equipment-item"
             data-aos="fade-up"
             data-aos-delay="50"
           >
@@ -346,7 +363,7 @@
           </div>
 
           <div
-            class="group relative overflow-hidden rounded-2xl"
+            class="group relative overflow-hidden rounded-2xl equipment-item"
             data-aos="fade-up"
             data-aos-delay="100"
           >
@@ -367,7 +384,7 @@
           </div>
 
           <div
-            class="group relative overflow-hidden rounded-2xl"
+            class="group relative overflow-hidden rounded-2xl equipment-item"
             data-aos="fade-up"
             data-aos-delay="150"
           >
@@ -388,7 +405,7 @@
           </div>
 
           <div
-            class="group relative overflow-hidden rounded-2xl"
+            class="group relative overflow-hidden rounded-2xl equipment-item"
             data-aos="fade-up"
             data-aos-delay="50"
           >
@@ -409,7 +426,7 @@
           </div>
 
           <div
-            class="group relative overflow-hidden rounded-2xl"
+            class="group relative overflow-hidden rounded-2xl equipment-item"
             data-aos="fade-up"
             data-aos-delay="100"
           >
@@ -428,7 +445,7 @@
           </div>
 
           <div
-            class="group relative overflow-hidden rounded-2xl"
+            class="group relative overflow-hidden rounded-2xl equipment-item"
             data-aos="fade-up"
             data-aos-delay="150"
           >
@@ -449,7 +466,7 @@
           </div>
 
           <div
-            class="group relative overflow-hidden rounded-2xl"
+            class="group relative overflow-hidden rounded-2xl equipment-item"
             data-aos="fade-up"
             data-aos-delay="50"
           >
@@ -468,7 +485,7 @@
           </div>
 
           <div
-            class="group relative overflow-hidden rounded-2xl"
+            class="group relative overflow-hidden rounded-2xl equipment-item"
             data-aos="fade-up"
             data-aos-delay="100"
           >
@@ -487,7 +504,7 @@
           </div>
 
           <div
-            class="group relative overflow-hidden rounded-2xl"
+            class="group relative overflow-hidden rounded-2xl equipment-item"
             data-aos="fade-up"
             data-aos-delay="150"
           >
@@ -506,7 +523,7 @@
           </div>
 
           <div
-            class="group relative overflow-hidden rounded-2xl"
+            class="group relative overflow-hidden rounded-2xl equipment-item"
             data-aos="fade-up"
             data-aos-delay="50"
           >
@@ -525,7 +542,7 @@
           </div>
 
           <div
-            class="group relative overflow-hidden rounded-2xl"
+            class="group relative overflow-hidden rounded-2xl equipment-item"
             data-aos="fade-up"
             data-aos-delay="100"
           >
@@ -544,7 +561,7 @@
           </div>
 
           <div
-            class="group relative overflow-hidden rounded-2xl"
+            class="group relative overflow-hidden rounded-2xl equipment-item"
             data-aos="fade-up"
             data-aos-delay="150"
           >
@@ -563,7 +580,7 @@
           </div>
 
           <div
-            class="group relative overflow-hidden rounded-2xl"
+            class="group relative overflow-hidden rounded-2xl equipment-item"
             data-aos="fade-up"
             data-aos-delay="50"
           >
@@ -582,7 +599,7 @@
           </div>
 
           <div
-            class="group relative overflow-hidden rounded-2xl"
+            class="group relative overflow-hidden rounded-2xl equipment-item"
             data-aos="fade-up"
             data-aos-delay="100"
           >
@@ -603,7 +620,7 @@
           </div>
 
           <div
-            class="group relative overflow-hidden rounded-2xl"
+            class="group relative overflow-hidden rounded-2xl equipment-item"
             data-aos="fade-up"
             data-aos-delay="150"
           >
@@ -622,7 +639,7 @@
           </div>
 
           <div
-            class="group relative overflow-hidden rounded-2xl"
+            class="group relative overflow-hidden rounded-2xl equipment-item"
             data-aos="fade-up"
             data-aos-delay="50"
           >
@@ -641,7 +658,7 @@
           </div>
 
           <div
-            class="group relative overflow-hidden rounded-2xl"
+            class="group relative overflow-hidden rounded-2xl equipment-item"
             data-aos="fade-up"
             data-aos-delay="100"
           >
@@ -660,7 +677,7 @@
           </div>
 
           <div
-            class="group relative overflow-hidden rounded-2xl"
+            class="group relative overflow-hidden rounded-2xl equipment-item"
             data-aos="fade-up"
             data-aos-delay="150"
           >
@@ -679,7 +696,7 @@
           </div>
 
           <div
-            class="group relative overflow-hidden rounded-2xl"
+            class="group relative overflow-hidden rounded-2xl equipment-item"
             data-aos="fade-up"
             data-aos-delay="50"
           >
@@ -698,7 +715,7 @@
           </div>
 
           <div
-            class="group relative overflow-hidden rounded-2xl"
+            class="group relative overflow-hidden rounded-2xl equipment-item"
             data-aos="fade-up"
             data-aos-delay="100"
           >
@@ -717,7 +734,7 @@
           </div>
 
           <div
-            class="group relative overflow-hidden rounded-2xl"
+            class="group relative overflow-hidden rounded-2xl equipment-item"
             data-aos="fade-up"
             data-aos-delay="150"
           >
@@ -736,7 +753,7 @@
           </div>
 
           <div
-            class="group relative overflow-hidden rounded-2xl"
+            class="group relative overflow-hidden rounded-2xl equipment-item"
             data-aos="fade-up"
             data-aos-delay="50"
           >
@@ -755,7 +772,7 @@
           </div>
 
           <div
-            class="group relative overflow-hidden rounded-2xl"
+            class="group relative overflow-hidden rounded-2xl equipment-item"
             data-aos="fade-up"
             data-aos-delay="100"
           >
@@ -774,7 +791,7 @@
           </div>
 
           <div
-            class="group relative overflow-hidden rounded-2xl"
+            class="group relative overflow-hidden rounded-2xl equipment-item"
             data-aos="fade-up"
             data-aos-delay="150"
           >
@@ -795,7 +812,7 @@
           </div>
 
           <div
-            class="group relative overflow-hidden rounded-2xl"
+            class="group relative overflow-hidden rounded-2xl equipment-item"
             data-aos="fade-up"
             data-aos-delay="50"
           >
@@ -814,7 +831,7 @@
           </div>
 
           <div
-            class="group relative overflow-hidden rounded-2xl"
+            class="group relative overflow-hidden rounded-2xl equipment-item"
             data-aos="fade-up"
             data-aos-delay="100"
           >
@@ -833,7 +850,7 @@
           </div>
 
           <div
-            class="group relative overflow-hidden rounded-2xl"
+            class="group relative overflow-hidden rounded-2xl equipment-item"
             data-aos="fade-up"
             data-aos-delay="150"
           >
@@ -852,7 +869,7 @@
           </div>
 
           <div
-            class="group relative overflow-hidden rounded-2xl"
+            class="group relative overflow-hidden rounded-2xl equipment-item"
             data-aos="fade-up"
             data-aos-delay="50"
           >
@@ -871,7 +888,7 @@
           </div>
 
           <div
-            class="group relative overflow-hidden rounded-2xl"
+            class="group relative overflow-hidden rounded-2xl equipment-item"
             data-aos="fade-up"
             data-aos-delay="100"
           >
@@ -890,7 +907,7 @@
           </div>
 
           <div
-            class="group relative overflow-hidden rounded-2xl"
+            class="group relative overflow-hidden rounded-2xl equipment-item"
             data-aos="fade-up"
             data-aos-delay="150"
           >
@@ -909,7 +926,7 @@
           </div>
 
           <div
-            class="group relative overflow-hidden rounded-2xl"
+            class="group relative overflow-hidden rounded-2xl equipment-item"
             data-aos="fade-up"
             data-aos-delay="50"
           >
@@ -930,7 +947,7 @@
           </div>
 
           <div
-            class="group relative overflow-hidden rounded-2xl"
+            class="group relative overflow-hidden rounded-2xl equipment-item"
             data-aos="fade-up"
             data-aos-delay="100"
           >
@@ -951,7 +968,7 @@
           </div>
 
           <div
-            class="group relative overflow-hidden rounded-2xl"
+            class="group relative overflow-hidden rounded-2xl equipment-item"
             data-aos="fade-up"
             data-aos-delay="150"
           >
@@ -970,7 +987,7 @@
           </div>
 
           <div
-            class="group relative overflow-hidden rounded-2xl"
+            class="group relative overflow-hidden rounded-2xl equipment-item"
             data-aos="fade-up"
             data-aos-delay="50"
           >
@@ -989,7 +1006,7 @@
           </div>
 
           <div
-            class="group relative overflow-hidden rounded-2xl"
+            class="group relative overflow-hidden rounded-2xl equipment-item"
             data-aos="fade-up"
             data-aos-delay="100"
           >
@@ -1008,7 +1025,7 @@
           </div>
 
           <div
-            class="group relative overflow-hidden rounded-2xl"
+            class="group relative overflow-hidden rounded-2xl equipment-item"
             data-aos="fade-up"
             data-aos-delay="150"
           >
@@ -1029,7 +1046,7 @@
           </div>
 
           <div
-            class="group relative overflow-hidden rounded-2xl"
+            class="group relative overflow-hidden rounded-2xl equipment-item"
             data-aos="fade-up"
             data-aos-delay="50"
           >
@@ -1050,7 +1067,7 @@
           </div>
 
           <div
-            class="group relative overflow-hidden rounded-2xl"
+            class="group relative overflow-hidden rounded-2xl equipment-item"
             data-aos="fade-up"
             data-aos-delay="100"
           >
@@ -1071,7 +1088,7 @@
           </div>
 
           <div
-            class="group relative overflow-hidden rounded-2xl"
+            class="group relative overflow-hidden rounded-2xl equipment-item"
             data-aos="fade-up"
             data-aos-delay="150"
           >
@@ -1090,7 +1107,7 @@
           </div>
 
           <div
-            class="group relative overflow-hidden rounded-2xl"
+            class="group relative overflow-hidden rounded-2xl equipment-item"
             data-aos="fade-up"
             data-aos-delay="50"
           >
@@ -1111,7 +1128,7 @@
           </div>
 
           <div
-            class="group relative overflow-hidden rounded-2xl"
+            class="group relative overflow-hidden rounded-2xl equipment-item"
             data-aos="fade-up"
             data-aos-delay="100"
           >
@@ -1130,7 +1147,7 @@
           </div>
 
           <div
-            class="group relative overflow-hidden rounded-2xl"
+            class="group relative overflow-hidden rounded-2xl equipment-item"
             data-aos="fade-up"
             data-aos-delay="150"
           >
@@ -1149,7 +1166,7 @@
           </div>
 
           <div
-            class="group relative overflow-hidden rounded-2xl"
+            class="group relative overflow-hidden rounded-2xl equipment-item"
             data-aos="fade-up"
             data-aos-delay="50"
           >
@@ -1168,7 +1185,7 @@
           </div>
 
           <div
-            class="group relative overflow-hidden rounded-2xl"
+            class="group relative overflow-hidden rounded-2xl equipment-item"
             data-aos="fade-up"
             data-aos-delay="100"
           >
@@ -1187,7 +1204,7 @@
           </div>
 
           <div
-            class="group relative overflow-hidden rounded-2xl"
+            class="group relative overflow-hidden rounded-2xl equipment-item"
             data-aos="fade-up"
             data-aos-delay="150"
           >
@@ -1206,7 +1223,7 @@
           </div>
 
           <div
-            class="group relative overflow-hidden rounded-2xl"
+            class="group relative overflow-hidden rounded-2xl equipment-item"
             data-aos="fade-up"
             data-aos-delay="50"
           >
@@ -1225,7 +1242,7 @@
           </div>
 
           <div
-            class="group relative overflow-hidden rounded-2xl"
+            class="group relative overflow-hidden rounded-2xl equipment-item"
             data-aos="fade-up"
             data-aos-delay="100"
           >
@@ -1244,7 +1261,7 @@
           </div>
 
           <div
-            class="group relative overflow-hidden rounded-2xl"
+            class="group relative overflow-hidden rounded-2xl equipment-item"
             data-aos="fade-up"
             data-aos-delay="150"
           >
@@ -1262,14 +1279,14 @@
             </div>
           </div>
 
-          <div
-            class="group relative overflow-hidden rounded-2xl"
+          <!-- <div
+            class="group relative overflow-hidden rounded-2xl equipment-item"
             data-aos="fade-up"
             data-aos-delay="50"
           >
             <div class="aspect-[4/3]">
               <img
-                src="assets/images/equipments/53.jpeg"
+                src="assets/images/equipments/53.jpg"
                 alt="Forklift"
                 class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
               />
@@ -1279,10 +1296,10 @@
             >
               <p class="text-white font-bold text-lg">Forklift</p>
             </div>
-          </div>
+          </div> -->
 
           <div
-            class="group relative overflow-hidden rounded-2xl"
+            class="group relative overflow-hidden rounded-2xl equipment-item"
             data-aos="fade-up"
             data-aos-delay="100"
           >
@@ -1296,12 +1313,12 @@
             <div
               class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-dark-950/40 to-transparent flex items-end p-6"
             >
-              <p class="text-white font-bold text-lg">Forklift</p>
+              <p class="text-white font-bold text-lg"></p>
             </div>
           </div>
 
           <div
-            class="group relative overflow-hidden rounded-2xl"
+            class="group relative overflow-hidden rounded-2xl equipment-item"
             data-aos="fade-up"
             data-aos-delay="150"
           >
@@ -1322,7 +1339,7 @@
           </div>
 
           <div
-            class="group relative overflow-hidden rounded-2xl"
+            class="group relative overflow-hidden rounded-2xl equipment-item"
             data-aos="fade-up"
             data-aos-delay="50"
           >
@@ -1341,7 +1358,7 @@
           </div>
 
           <div
-            class="group relative overflow-hidden rounded-2xl"
+            class="group relative overflow-hidden rounded-2xl equipment-item"
             data-aos="fade-up"
             data-aos-delay="100"
           >
@@ -1628,7 +1645,7 @@
         class="absolute inset-0 w-full h-full object-cover"
       />
       <div
-        class="absolute inset-0 bg-gradient-to-r from-dark-950 via-dark-950/95 to-dark-950/80"
+        class="absolute inset-0 bg-gradient-to-r from-dark-950 via-dark-950/80 to-dark-950/50"
       ></div>
       <div
         class="relative max-w-7xl mx-auto px-4 text-center"
@@ -1804,6 +1821,41 @@
       <i class="fas fa-arrow-up"></i>
     </button>
 
+    <!-- Equipment Preview Modal -->
+    <div
+      id="equipmentModal"
+      class="fixed inset-0 bg-black/90 z-[100] hidden items-center justify-center p-4"
+    >
+      <button
+        id="closeModal"
+        class="absolute top-4 right-4 w-12 h-12 bg-white/10 hover:bg-white/20 rounded-full flex items-center justify-center text-white text-xl transition-all z-10"
+      >
+        <i class="fas fa-times"></i>
+      </button>
+
+      <button
+        id="prevEquipment"
+        class="absolute left-4 top-1/2 -translate-y-1/2 w-12 h-12 bg-white/10 hover:bg-white/20 rounded-full flex items-center justify-center text-white text-xl transition-all z-10"
+      >
+        <i class="fas fa-chevron-left"></i>
+      </button>
+
+      <button
+        id="nextEquipment"
+        class="absolute right-4 top-1/2 -translate-y-1/2 w-12 h-12 bg-white/10 hover:bg-white/20 rounded-full flex items-center justify-center text-white text-xl transition-all z-10"
+      >
+        <i class="fas fa-chevron-right"></i>
+      </button>
+
+      <div class="text-center">
+        <img id="modalImage" src="" alt="" class="rounded-xl shadow-2xl mb-6" />
+        <h3
+          id="modalTitle"
+          class="font-display text-2xl md:text-3xl font-bold text-white"
+        ></h3>
+      </div>
+    </div>
+
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
     <script>
       AOS.init({ duration: 1000, once: true, offset: 100 });
@@ -1824,6 +1876,91 @@
       scrollTopBtn.addEventListener("click", () =>
         window.scrollTo({ top: 0, behavior: "smooth" })
       );
+
+      // Equipment Modal Functionality
+      const modal = document.getElementById("equipmentModal");
+      const modalImage = document.getElementById("modalImage");
+      const modalTitle = document.getElementById("modalTitle");
+      const closeModalBtn = document.getElementById("closeModal");
+      const prevBtn = document.getElementById("prevEquipment");
+      const nextBtn = document.getElementById("nextEquipment");
+
+      let equipmentItems = [];
+      let currentIndex = 0;
+
+      // Collect all equipment items
+      document.addEventListener("DOMContentLoaded", () => {
+        const items = document.querySelectorAll(".equipment-item");
+        items.forEach((item, index) => {
+          const img = item.querySelector("img");
+          const name = item.querySelector("p").textContent;
+          equipmentItems.push({
+            src: img.src,
+            name: name,
+          });
+
+          // Add click event to open modal
+          item.addEventListener("click", () => {
+            currentIndex = index;
+            showEquipment(currentIndex);
+            modal.classList.remove("hidden");
+            modal.classList.add("flex");
+            document.body.style.overflow = "hidden";
+          });
+        });
+      });
+
+      function showEquipment(index) {
+        const equipment = equipmentItems[index];
+        modalImage.src = equipment.src;
+        modalImage.alt = equipment.name;
+        modalTitle.textContent = equipment.name;
+      }
+
+      function closeModal() {
+        modal.classList.add("hidden");
+        modal.classList.remove("flex");
+        document.body.style.overflow = "auto";
+      }
+
+      // Close modal events
+      closeModalBtn.addEventListener("click", closeModal);
+      modal.addEventListener("click", (e) => {
+        if (e.target === modal) {
+          closeModal();
+        }
+      });
+
+      // Navigation
+      prevBtn.addEventListener("click", (e) => {
+        e.stopPropagation();
+        currentIndex =
+          (currentIndex - 1 + equipmentItems.length) % equipmentItems.length;
+        showEquipment(currentIndex);
+      });
+
+      nextBtn.addEventListener("click", (e) => {
+        e.stopPropagation();
+        currentIndex = (currentIndex + 1) % equipmentItems.length;
+        showEquipment(currentIndex);
+      });
+
+      // Keyboard navigation
+      document.addEventListener("keydown", (e) => {
+        if (!modal.classList.contains("hidden")) {
+          if (e.key === "Escape") {
+            closeModal();
+          } else if (e.key === "ArrowLeft") {
+            currentIndex =
+              (currentIndex - 1 + equipmentItems.length) %
+              equipmentItems.length;
+            showEquipment(currentIndex);
+          } else if (e.key === "ArrowRight") {
+            currentIndex = (currentIndex + 1) % equipmentItems.length;
+            showEquipment(currentIndex);
+          }
+        }
+      });
     </script>
   </body>
 </html>
